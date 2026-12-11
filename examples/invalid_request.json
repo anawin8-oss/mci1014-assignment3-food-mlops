@@ -1,0 +1,11 @@
+{
+  "event_ref": "DEMO-BAD",
+  "category": "snack",
+  "storage": "fridge",
+  "entry_source": "receipt_ocr",
+  "purchase_date": "12/09/2026",
+  "printed_expiry_date": "2026-12-01",
+  "quantity": 0,
+  "price_rm": -4.5,
+  "member_name": "Aina Rahman"
+}

@@ -1,0 +1,8 @@
+[
+  {"event_ref": "DEMO-002", "category": "vegetables", "storage": "fridge", "entry_source": "manual",
+   "purchase_date": "2026-12-19", "printed_expiry_date": null, "quantity": 1, "price_rm": 2.5},
+  {"event_ref": "DEMO-003", "category": "cooked_rice", "storage": "fridge", "entry_source": "manual",
+   "purchase_date": "2026-12-19", "quantity": 2, "price_rm": 1.0},
+  {"event_ref": "DEMO-004", "category": "seafood", "storage": "fridge", "entry_source": "receipt_ocr",
+   "purchase_date": "2026-12-19", "quantity": 0.5, "price_rm": 9.9}
+]

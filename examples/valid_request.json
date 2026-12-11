@@ -1,0 +1,10 @@
+{
+  "event_ref": "DEMO-001",
+  "category": "bread",
+  "storage": "pantry",
+  "entry_source": "receipt_ocr",
+  "purchase_date": "2026-12-19",
+  "printed_expiry_date": "2026-12-23",
+  "quantity": 1,
+  "price_rm": 3.2
+}

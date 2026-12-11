@@ -127,7 +127,13 @@ def run_experiment(spec, df, X_all, y, split, cfg):
         t0 = time.perf_counter()
         model.predict_proba(one)
         times.append(time.perf_counter() - t0)
-    return {"spec": spec, "model": model, "oof_dev_metrics": dev_metrics, "threshold": thr,
+    sweep = []
+    for target in (0.3, 0.4, 0.5, 0.6, 0.7, 0.8):
+        t = operating_threshold(y[val_idx], oof[val_idx], target)
+        m = metrics_at(y[val_idx], oof[val_idx], t)
+        sweep.append({"target_recall": target, "threshold": m["threshold"], "recall_wasted": m["recall_wasted"],
+                      "flag_rate": m["flag_rate"], "precision_wasted": m["precision_wasted"]})
+    return {"spec": spec, "model": model, "oof_dev_metrics": dev_metrics, "threshold": thr, "dev_sweep": sweep,
             "test_metrics": test_metrics, "test_score": test_score,
             "latency_ms_median": round(float(np.median(times)) * 1000, 3)}
 
@@ -140,9 +146,13 @@ def select(results: dict, cfg: dict) -> dict:
     for eid, r in results.items():
         role = r["spec"]["role"]
         ap = r["oof_dev_metrics"]["average_precision"]
-        if role == "leakage_probe" or ap >= LEAKAGE_SUSPECT_AP:
-            decisions[eid] = ("rejected", f"leakage probe: uses a post-outcome field; development AP {ap} is "
-                                          f"implausibly high (>= {LEAKAGE_SUSPECT_AP})")
+        if role == "leakage_probe":
+            extra = ", ".join(r["spec"].get("extra_features", []))
+            decisions[eid] = ("rejected", f"rejected by design: uses post-outcome field(s) [{extra}] that do not exist "
+                                          f"when an item is confirmed; its development AP {ap} shows how leakage "
+                                          "inflates results")
+        elif ap >= LEAKAGE_SUSPECT_AP:
+            decisions[eid] = ("rejected", f"development AP {ap} >= {LEAKAGE_SUSPECT_AP}: leakage suspected")
         elif role == "alternative_candidate":
             decisions[eid] = ("rejected", f"exploratory alternative; development AP {ap} vs baseline "
                                           f"{base['oof_dev_metrics']['average_precision']}; less interpretable")
@@ -156,7 +166,8 @@ def select(results: dict, cfg: dict) -> dict:
     else:
         decisions[cid] = ("rejected", f"development AP gain over baseline is {gain}, below the required {margin}; "
                                       "no evidence it ranks wasted items better, and it is harder to explain")
-        decisions[bid] = ("selected", "candidate did not beat it; simplest model with equal or better evidence")
+        decisions[bid] = ("selected", "kept as the reference model because the candidate did not beat it; "
+                                      "selection is not acceptance - see the quality gate")
         chosen = bid
     return {"selected": chosen, "decisions": decisions, "candidate_dev_ap_gain": gain}
 
@@ -326,6 +337,9 @@ def run(cfg: dict, write: bool, allow_dirty: bool) -> dict:
     })
     write_json(REPORTS / "experiment_results.json", {"run_id": run_id, **summary})
     write_json(REPORTS / "slice_analysis.json", {"run_id": run_id, "slices": slices})
+    write_json(REPORTS / "threshold_sweep_dev.json", {
+        "note": "development out-of-fold scores; recall of wasted items vs share of all items flagged",
+        **{eid: r["dev_sweep"] for eid, r in results.items()}})
     write_json(REPORTS / "model_explanations.json",
                {eid: explain(r["model"]) for eid, r in results.items()})
     write_json(REPORTS / "latency_and_size.json", {
