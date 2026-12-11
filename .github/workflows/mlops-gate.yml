@@ -1,0 +1,68 @@
+name: mlops-quality-gate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  model-quality-gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout the submitted commit
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0          # full history: the gate checks the training commit is an ancestor
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Install pinned dependencies
+        run: pip install -r requirements.txt
+
+      - name: Record environment
+        run: |
+          python --version | tee reports/ci_environment.txt
+          pip freeze | tee -a reports/ci_environment.txt
+
+      - name: Automated quality gate (reproducibility, tests, inference, controlled failures, acceptance verdict)
+        run: python tools/run_quality_gate.py
+
+      - name: Write the verdict to the run summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          g = json.load(open("reports/acceptance_gate.json"))
+          s = json.load(open("reports/quality_gate_summary.json"))
+          print(f"## Model acceptance verdict: **{g['verdict']}** ({g['model']})")
+          for r in g["reasons"]:
+              print(f"- {r}")
+          print("\n| Step | Exit | Expected | As expected |\n|---|---|---|---|")
+          for st in s["steps"]:
+              print(f"| {st['step']} | {st['exit_code']} | {st['expected_exit_code']} | {st['as_expected']} |")
+          PY
+
+      - name: Record run identity
+        if: always()
+        run: |
+          cat > reports/ci_run.json <<JSON
+          {"commit": "${{ github.sha }}", "ref": "${{ github.ref }}", "run_id": "${{ github.run_id }}",
+           "run_number": "${{ github.run_number }}", "finished_utc": "$(date -u +%Y-%m-%dT%H:%M:%SZ)"}
+          JSON
+
+      - name: Upload machine-readable evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mlops-evidence-${{ github.sha }}
+          path: |
+            reports/
+            metadata/
+            experiments/
+            models/

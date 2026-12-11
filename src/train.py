@@ -368,6 +368,7 @@ def run(cfg: dict, write: bool, allow_dirty: bool) -> dict:
         **{eid: metrics_at(y_test, r["test_score"], capacity_threshold(r["dev_sweep"]))
            for eid, r in results.items() if r["spec"]["role"] in ("baseline", "candidate")}})
 
+    RUNS_CSV.parent.mkdir(parents=True, exist_ok=True)
     new_file = not RUNS_CSV.exists()
     with open(RUNS_CSV, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
