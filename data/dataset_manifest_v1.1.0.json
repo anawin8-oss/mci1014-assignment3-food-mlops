@@ -1,0 +1,124 @@
+{
+  "release_id": "UFFA-FE-v1.1.0",
+  "schema_version": "1.1.0",
+  "contract": {
+    "path": "metadata/contracts/data_contract_v1.1.0.json",
+    "sha256": "27324c77ad04bd7b6320bdcc2f639cc77561ac36207918daf9a3772c92e027b4"
+  },
+  "source": {
+    "source_id": "SRC-SYN-001",
+    "path": "data/raw/sample_input.csv",
+    "sha256": "7ac5ab8df8356419a4d243957963d74f52fc81df81c5d58709b800fcd5236953",
+    "rows": 247,
+    "synthetic": true
+  },
+  "output": {
+    "path": "data/processed/releases/v1.1.0/controlled_dataset.csv",
+    "sha256": "6c56a2262ecae86eed8303dcaf83ca9445d9d605830c67af83abf76fa6e66ad1",
+    "rows": 230,
+    "columns": [
+      "event_id",
+      "member_id",
+      "item_name",
+      "category",
+      "storage",
+      "is_high_risk",
+      "purchase_date",
+      "purchase_week",
+      "printed_expiry_date",
+      "has_printed_date",
+      "opened_date",
+      "quantity",
+      "unit",
+      "price_rm",
+      "entry_source",
+      "outcome",
+      "discard_reason",
+      "outcome_date",
+      "days_to_outcome",
+      "wasted_before_use",
+      "days_open_to_outcome"
+    ],
+    "period": [
+      "2026-07-04",
+      "2026-10-23"
+    ],
+    "label_positive_share": 0.2,
+    "rows_per_category": {
+      "bread": 29,
+      "cooked_rice": 38,
+      "dairy": 36,
+      "dry_goods": 8,
+      "eggs": 13,
+      "fruit": 17,
+      "leftovers": 17,
+      "raw_meat": 22,
+      "seafood": 6,
+      "vegetables": 44
+    }
+  },
+  "quarantine": {
+    "path": "data/quarantine/v1.1.0/rejected_rows.csv",
+    "sha256": "6da033fbd803686b2d59170c1cb44d81a42baa075e3ece315ba2c455fb7e52ae",
+    "rows": 12,
+    "rate": 0.0486
+  },
+  "filtered_unlabelled": {
+    "path": "data/quarantine/v1.1.0/filtered_unlabelled.csv",
+    "sha256": "071d94a571542c80e6c4a33aa60176951520b85a75d572d205f1ad0a2907d372",
+    "rows": 5
+  },
+  "code": {
+    "commit": "89df5507cc78ecbea3fde38a0dc3d678ff5dad33",
+    "uncommitted_changes": false,
+    "pipeline_version": "1.0.0",
+    "entrypoint": "python src/run_pipeline.py --config config/release_v1.1.0.json"
+  },
+  "parameters": {
+    "config_path": "config/release_v1.1.0.json",
+    "config_sha256": "579a846dc314952f60885033c5f748066075a0408eefe586857781a1536d4701",
+    "as_of_date": "2026-10-31",
+    "thresholds": {
+      "max_quarantine_rate": 0.1,
+      "min_label_share": 0.05,
+      "max_label_share": 0.4,
+      "min_rows_per_category": 5,
+      "min_member_share": 0.08
+    },
+    "pseudonym_salt_id": "uffa-synthetic-2026 (synthetic only - real salt kept out of git)"
+  },
+  "timestamps": {
+    "build_started_utc": "2026-11-10T08:39:57+00:00",
+    "build_finished_utc": "2026-11-10T08:39:57+00:00",
+    "data_as_of": "2026-10-31"
+  },
+  "quality_gate": {
+    "result": "PASS",
+    "rules_checked": [
+      "DS-01",
+      "DS-02",
+      "DS-03",
+      "DS-04",
+      "DS-05",
+      "DS-06",
+      "DS-07",
+      "DS-08",
+      "DS-09",
+      "DS-10",
+      "DS-11"
+    ]
+  },
+  "approval": {
+    "status": "approved",
+    "change_ref": "CR-001",
+    "approved_by": "S3 App maintainer (Anawin)",
+    "reviewed_with": "S1 Household grocery planner",
+    "approved_on": "2026-11-10"
+  },
+  "previous_release": {
+    "release_id": "UFFA-FE-v1.0.0",
+    "schema_version": "1.0.0",
+    "output_sha256": "309cfba8d0730f3432715349a53e4918d23c3aab44ae52b7374f0d1b43237d1b",
+    "rows": 230
+  }
+}

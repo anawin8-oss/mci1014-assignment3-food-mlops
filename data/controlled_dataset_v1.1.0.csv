@@ -1,0 +1,231 @@
+event_id,member_id,item_name,category,storage,is_high_risk,purchase_date,purchase_week,printed_expiry_date,has_printed_date,opened_date,quantity,unit,price_rm,entry_source,outcome,discard_reason,outcome_date,days_to_outcome,wasted_before_use,days_open_to_outcome
+E00001,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-07-04,2026-W27,,0,,1.5,kg,13.42,receipt_ocr,used,,2026-07-05,1,0,
+E00002,M6a08aa17,Kangkung,vegetables,fridge,0,2026-07-04,2026-W27,,0,,1,bunch,2.78,manual,used,,2026-07-05,1,0,
+E00003,M1a202cae,Tomatoes,vegetables,fridge,0,2026-07-04,2026-W27,,0,,0.5,kg,4.48,receipt_ocr,used,,2026-07-13,9,0,
+E00004,M1a202cae,White bread loaf,bread,pantry,0,2026-07-04,2026-W27,2026-07-07,1,2026-07-05,1,loaf,2.82,receipt_ocr,used,,2026-07-07,3,0,2
+E00005,Mdc6f5a52,Bananas,fruit,pantry,0,2026-07-05,2026-W27,,0,,1,comb,5.47,manual,discarded,expired,2026-07-10,5,1,
+E00006,M2c15e85b,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-05,2026-W27,,0,,1,bowl,1.44,manual,used,,2026-07-06,1,0,
+E00007,M6a08aa17,Fresh milk 1L,dairy,fridge,1,2026-07-05,2026-W27,2026-07-09,1,2026-07-05,1,bottle,6.34,receipt_ocr,used,,2026-07-07,2,0,2
+E00008,M1a202cae,Sawi,vegetables,fridge,0,2026-07-07,2026-W28,,0,,2,bunch,2.90,receipt_ocr,used,,2026-07-10,3,0,
+E00009,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-08,2026-W28,,0,,1,bowl,1.43,manual,used,,2026-07-09,1,0,
+E00010,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-07-08,2026-W28,2026-07-15,1,2026-07-09,1,bottle,6.16,manual,used,,2026-07-09,1,0,0
+E00011,Mdc6f5a52,Papaya,fruit,pantry,0,2026-07-09,2026-W28,,0,,1,piece,4.58,receipt_ocr,used,,2026-07-10,1,0,
+E00012,M1a202cae,Bananas,fruit,pantry,0,2026-07-11,2026-W28,,0,,2,comb,5.76,receipt_ocr,used,,2026-07-14,3,0,
+E00013,M1a202cae,Cheese slices,dairy,fridge,1,2026-07-11,2026-W28,2026-07-31,1,2026-07-11,1,pack,7.72,receipt_ocr,discarded,forgot,2026-07-30,19,1,19
+E00014,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-11,2026-W28,,0,,1,bowl,1.06,manual,used,,2026-07-14,3,0,
+E00015,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-07-11,2026-W28,2026-07-19,1,,1,bottle,6.72,receipt_ocr,used,,2026-07-17,6,0,
+E00016,M1a202cae,Instant noodles,dry_goods,pantry,0,2026-07-11,2026-W28,2026-12-13,1,,2,pack,3.94,manual,used,,2026-08-10,30,0,
+E00017,M6a08aa17,Sawi,vegetables,fridge,0,2026-07-11,2026-W28,,0,,1,bunch,1.96,receipt_ocr,used,,2026-07-14,3,0,
+E00018,Mdc6f5a52,Tomatoes,vegetables,fridge,0,2026-07-11,2026-W28,,0,,0.5,kg,2.71,receipt_ocr,used,,2026-07-15,4,0,
+E00019,Mdc6f5a52,White bread loaf,bread,pantry,0,2026-07-11,2026-W28,2026-07-15,1,2026-07-11,1,loaf,3.46,manual,used,,2026-07-14,3,0,3
+E00020,M6a08aa17,White bread loaf,bread,pantry,0,2026-07-11,2026-W28,2026-07-18,1,2026-07-12,2,loaf,2.89,manual,used,,2026-07-16,5,0,4
+E00021,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-12,2026-W28,,0,,1,bowl,0.04,manual,used,,2026-07-13,1,0,
+E00022,M1a202cae,Eggs (10),eggs,pantry,0,2026-07-12,2026-W28,2026-07-28,1,2026-07-13,1,tray,6.46,receipt_ocr,used,,2026-07-24,12,0,11
+E00023,M1a202cae,Kangkung,vegetables,fridge,0,2026-07-12,2026-W28,,0,,2,bunch,2.52,manual,discarded,spoiled,2026-07-16,4,1,
+E00024,M6a08aa17,Leftover curry,leftovers,fridge,1,2026-07-12,2026-W28,,0,,2,container,4.85,manual,used,,2026-07-13,1,0,
+E00025,Mdc6f5a52,Papaya,fruit,pantry,0,2026-07-12,2026-W28,,0,,1,piece,4.12,manual,used,,2026-07-14,2,0,
+E00026,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-13,2026-W29,,0,,1,bowl,0.43,manual,used,,2026-07-14,1,0,
+E00027,M1a202cae,Leftover curry,leftovers,fridge,1,2026-07-13,2026-W29,,0,,1,container,0.04,manual,used,,2026-07-14,1,0,
+E00028,M6a08aa17,Chicken (whole),raw_meat,fridge,1,2026-07-14,2026-W29,,0,,0.5,kg,14.03,receipt_ocr,used,,2026-07-15,1,0,
+E00029,M1a202cae,Eggs (10),eggs,pantry,0,2026-07-15,2026-W29,2026-08-07,1,2026-07-16,2,tray,5.18,manual,used,,2026-07-25,10,0,9
+E00030,M1a202cae,White bread loaf,bread,pantry,0,2026-07-15,2026-W29,2026-07-22,1,2026-07-16,1,loaf,4.19,manual,used,,2026-07-19,4,0,3
+E00031,Mdc6f5a52,Cheese slices,dairy,fridge,1,2026-07-16,2026-W29,2026-07-31,1,2026-07-18,1,pack,7.76,manual,discarded,spoiled,2026-07-30,14,1,12
+E00032,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-07-16,2026-W29,2026-07-21,1,2026-07-18,1,bottle,6.44,receipt_ocr,used,,2026-07-21,5,0,3
+E00033,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-07-18,2026-W29,,0,,1.5,kg,15.66,manual,used,,2026-07-20,2,0,
+E00034,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-18,2026-W29,,0,,1,bowl,0.51,manual,discarded,spoiled,2026-07-19,1,1,
+E00035,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-18,2026-W29,,0,,1,bowl,0.18,manual,used,,2026-07-19,1,0,
+E00036,Mdc6f5a52,Ikan kembung,seafood,fridge,1,2026-07-18,2026-W29,,0,,1,kg,13.76,receipt_ocr,used,,2026-07-19,1,0,
+E00037,M1a202cae,Kangkung,vegetables,fridge,0,2026-07-18,2026-W29,,0,,2,bunch,2.53,receipt_ocr,used,,2026-07-20,2,0,
+E00038,M6a08aa17,Bananas,fruit,pantry,0,2026-07-19,2026-W29,,0,,1,comb,3.06,receipt_ocr,used,,2026-07-22,3,0,
+E00039,M1a202cae,Eggs (10),eggs,pantry,0,2026-07-19,2026-W29,2026-08-09,1,2026-07-20,2,tray,5.45,receipt_ocr,discarded,spoiled,2026-08-08,20,1,19
+E00040,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-07-19,2026-W29,2026-07-26,1,2026-07-19,1,bottle,6.69,manual,used,,2026-07-25,6,0,6
+E00041,Mdc6f5a52,Sawi,vegetables,fridge,0,2026-07-19,2026-W29,,0,,1,bunch,2.27,receipt_ocr,used,,2026-07-20,1,0,
+E00042,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-21,2026-W30,,0,,2,bowl,0.50,manual,used,,2026-07-23,2,0,
+E00043,M1a202cae,White bread loaf,bread,pantry,0,2026-07-21,2026-W30,2026-07-29,1,,1,loaf,2.84,manual,used,,2026-07-25,4,0,
+E00044,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-07-22,2026-W30,,0,,1,kg,11.48,receipt_ocr,discarded,forgot,2026-07-24,2,1,
+E00045,M1a202cae,Leftover curry,leftovers,fridge,1,2026-07-22,2026-W30,,0,,1,container,4.05,manual,used,,2026-07-24,2,0,
+E00046,M1a202cae,Tomatoes,vegetables,fridge,0,2026-07-22,2026-W30,,0,,1,kg,3.42,manual,used,,2026-07-29,7,0,
+E00048,M6a08aa17,Bananas,fruit,pantry,0,2026-07-25,2026-W30,,0,,1,comb,5.63,receipt_ocr,discarded,spoiled,2026-07-28,3,1,
+E00049,M6a08aa17,Cheese slices,dairy,fridge,1,2026-07-25,2026-W30,2026-08-09,1,2026-07-26,1,pack,5.54,receipt_ocr,used,,2026-07-30,5,0,4
+E00050,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-25,2026-W30,,0,,1,bowl,1.02,manual,discarded,spoiled,2026-07-28,3,1,
+E00051,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-07-25,2026-W30,2026-08-02,1,,2,bottle,7.37,receipt_ocr,used,,2026-07-28,3,0,
+E00052,Mdc6f5a52,Instant noodles,dry_goods,pantry,0,2026-07-25,2026-W30,2027-03-17,1,2026-07-26,1,pack,5.45,manual,used,,2026-08-03,9,0,8
+E00053,M1a202cae,Kangkung,vegetables,fridge,0,2026-07-25,2026-W30,,0,,1,bunch,2.42,receipt_ocr,used,,2026-07-26,1,0,
+E00054,M1a202cae,Tomatoes,vegetables,fridge,0,2026-07-25,2026-W30,,0,,0.5,kg,4.03,manual,discarded,spoiled,2026-08-03,9,1,
+E00055,M1a202cae,White bread loaf,bread,pantry,0,2026-07-25,2026-W30,2026-07-30,1,2026-07-26,1,loaf,2.97,manual,used,,2026-07-26,1,0,0
+E00056,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-07-26,2026-W30,,0,,1,kg,15.49,receipt_ocr,used,,2026-07-28,2,0,
+E00057,Mdc6f5a52,Sawi,vegetables,fridge,0,2026-07-26,2026-W30,,0,,1,bunch,2.66,manual,used,,2026-07-28,2,0,
+E00058,M1a202cae,Prawns,seafood,freezer,1,2026-07-28,2026-W31,2026-09-06,1,,1,pack,22.95,receipt_ocr,used,,2026-09-04,38,0,
+E00059,Mdc6f5a52,Bananas,fruit,pantry,0,2026-07-29,2026-W31,,0,,1,comb,3.32,receipt_ocr,used,,2026-07-30,1,0,
+E00060,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-07-29,2026-W31,,0,,2,bowl,0.21,manual,used,,2026-07-30,1,0,
+E00061,M1a202cae,Kangkung,vegetables,fridge,0,2026-07-29,2026-W31,,0,,1,bunch,2.44,manual,used,,2026-07-30,1,0,
+E00062,M1a202cae,Leftover curry,leftovers,fridge,1,2026-07-30,2026-W31,,0,,2,container,0.08,manual,discarded,spoiled,2026-08-02,3,1,
+E00063,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-08-01,2026-W31,2026-08-05,1,2026-08-02,1,bottle,6.90,receipt_ocr,discarded,forgot,2026-08-06,5,1,4
+E00064,M1a202cae,Kangkung,vegetables,fridge,0,2026-08-01,2026-W31,,0,,1,bunch,2.79,manual,used,,2026-08-03,2,0,
+E00065,Mdc6f5a52,Leftover curry,leftovers,fridge,1,2026-08-01,2026-W31,,0,,1,container,4.29,manual,discarded,spoiled,2026-08-02,1,1,
+E00066,Mdc6f5a52,Leftover curry,leftovers,fridge,1,2026-08-01,2026-W31,,0,,1,container,4.23,manual,used,,2026-08-03,2,0,
+E00067,M6a08aa17,White bread loaf,bread,pantry,0,2026-08-01,2026-W31,2026-08-09,1,2026-08-03,1,loaf,4.12,receipt_ocr,used,,2026-08-05,4,0,2
+E00068,Mdc6f5a52,Sawi,vegetables,fridge,0,2026-08-02,2026-W31,,0,,1,bunch,2.08,manual,used,,2026-08-04,2,0,
+E00069,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-04,2026-W32,,0,,1,bowl,0.08,manual,used,,2026-08-06,2,0,
+E00070,M2c15e85b,Tomatoes,vegetables,fridge,0,2026-08-04,2026-W32,,0,,1,kg,3.98,receipt_ocr,used,,2026-08-08,4,0,
+E00071,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-08-05,2026-W32,,0,,1,kg,12.80,manual,used,,2026-08-07,2,0,
+E00072,M2c15e85b,Tomatoes,vegetables,fridge,0,2026-08-05,2026-W32,,0,,1,kg,2.50,receipt_ocr,discarded,spoiled,2026-08-11,6,1,
+E00073,Mdc6f5a52,White bread loaf,bread,pantry,0,2026-08-05,2026-W32,2026-08-11,1,2026-08-05,1,loaf,4.08,manual,used,,2026-08-08,3,0,3
+E00074,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-06,2026-W32,,0,,2,bowl,0.50,manual,discarded,expired,2026-08-08,2,1,
+E00075,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-06,2026-W32,,0,,1,bowl,0.69,manual,used,,2026-08-08,2,0,
+E00076,M2c15e85b,Leftover curry,leftovers,fridge,1,2026-08-06,2026-W32,,0,,2,container,1.55,manual,used,,2026-08-08,2,0,
+E00077,M6a08aa17,Chicken (whole),raw_meat,fridge,1,2026-08-08,2026-W32,,0,,1,kg,13.92,receipt_ocr,used,,2026-08-09,1,0,
+E00078,M6a08aa17,Fresh milk 1L,dairy,fridge,1,2026-08-08,2026-W32,2026-08-14,1,,1,bottle,6.35,receipt_ocr,discarded,spoiled,2026-08-12,4,1,
+E00079,M2c15e85b,Fresh milk 1L,dairy,fridge,1,2026-08-08,2026-W32,2026-08-15,1,2026-08-10,2,bottle,6.19,manual,used,,2026-08-11,3,0,1
+E00080,Mdc6f5a52,Tomatoes,vegetables,fridge,0,2026-08-08,2026-W32,,0,,1.5,kg,3.00,receipt_ocr,used,,2026-08-12,4,0,
+E00081,M1a202cae,White bread loaf,bread,pantry,0,2026-08-08,2026-W32,2026-08-14,1,2026-08-10,1,loaf,3.14,manual,used,,2026-08-11,3,0,1
+E00082,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-09,2026-W32,,0,,1,bowl,0.94,manual,used,,2026-08-10,1,0,
+E00083,M1a202cae,Leftover curry,leftovers,fridge,1,2026-08-09,2026-W32,,0,,1,container,2.44,manual,used,,2026-08-10,1,0,
+E00084,M6a08aa17,Rice 5kg,dry_goods,pantry,0,2026-08-09,2026-W32,2027-06-08,1,,2,bag,20.46,receipt_ocr,used,,2026-09-18,40,0,
+E00085,M1a202cae,Sawi,vegetables,fridge,0,2026-08-09,2026-W32,,0,,2,bunch,1.77,manual,used,,2026-08-12,3,0,
+E00086,M1a202cae,Bananas,fruit,pantry,0,2026-08-11,2026-W33,,0,,1,comb,3.27,manual,discarded,forgot,2026-08-17,6,1,
+E00087,Mdc6f5a52,Cheese slices,dairy,fridge,1,2026-08-11,2026-W33,2026-09-02,1,,1,pack,8.88,receipt_ocr,used,,2026-08-21,10,0,
+E00088,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-11,2026-W33,,0,,1,bowl,1.12,manual,used,,2026-08-12,1,0,
+E00089,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-12,2026-W33,,0,,1,bowl,0.98,manual,used,,2026-08-14,2,0,
+E00090,Mdc6f5a52,Tomatoes,vegetables,fridge,0,2026-08-12,2026-W33,,0,,1,kg,3.30,receipt_ocr,used,,2026-08-17,5,0,
+E00091,Mdc6f5a52,White bread loaf,bread,pantry,0,2026-08-12,2026-W33,2026-08-16,1,2026-08-13,1,loaf,2.66,manual,used,,2026-08-14,2,0,1
+E00092,M2c15e85b,Bananas,fruit,pantry,0,2026-08-15,2026-W33,,0,,1,comb,3.89,receipt_ocr,discarded,spoiled,2026-08-18,3,1,
+E00093,M2c15e85b,Chicken (whole),raw_meat,fridge,1,2026-08-15,2026-W33,,0,,1,kg,11.97,receipt_ocr,used,,2026-08-17,2,0,
+E00094,M6a08aa17,Eggs (10),eggs,pantry,0,2026-08-15,2026-W33,2026-09-06,1,2026-08-16,1,tray,4.60,receipt_ocr,discarded,spoiled,2026-09-06,22,1,21
+E00095,Mdc6f5a52,Instant noodles,dry_goods,pantry,0,2026-08-15,2026-W33,2027-02-26,1,,1,pack,4.90,manual,used,,2026-09-21,37,0,
+E00096,M1a202cae,White bread loaf,bread,pantry,0,2026-08-15,2026-W33,2026-08-21,1,,1,loaf,3.62,receipt_ocr,discarded,spoiled,2026-08-21,6,1,
+E00097,M6a08aa17,Yoghurt cup,dairy,fridge,1,2026-08-15,2026-W33,2026-08-26,1,2026-08-15,2,cup,2.43,receipt_ocr,used,,2026-08-22,7,0,7
+E00098,M1a202cae,Kangkung,vegetables,fridge,0,2026-08-16,2026-W33,,0,,1,bunch,2.96,manual,used,,2026-08-19,3,0,
+E00099,M1a202cae,Tomatoes,vegetables,fridge,0,2026-08-16,2026-W33,,0,,0.5,kg,4.04,receipt_ocr,used,,2026-08-20,4,0,
+E00100,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-08-18,2026-W34,2026-08-22,1,,1,bottle,7.06,receipt_ocr,used,,2026-08-22,4,0,
+E00101,M1a202cae,Leftover curry,leftovers,fridge,1,2026-08-18,2026-W34,,0,,1,container,0.67,manual,used,,2026-08-19,1,0,
+E00102,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-19,2026-W34,,0,,2,bowl,0.14,manual,used,,2026-08-20,1,0,
+E00103,Mdc6f5a52,Kangkung,vegetables,fridge,0,2026-08-19,2026-W34,,0,,2,bunch,2.94,receipt_ocr,used,,2026-08-20,1,0,
+E00104,M6a08aa17,Bananas,fruit,pantry,0,2026-08-20,2026-W34,,0,,2,comb,3.45,receipt_ocr,used,,2026-08-24,4,0,
+E00105,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-08-22,2026-W34,,0,,0.5,kg,12.31,receipt_ocr,used,,2026-08-23,1,0,
+E00106,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-22,2026-W34,,0,,1,bowl,1.12,manual,used,,2026-08-23,1,0,
+E00107,M1a202cae,Instant noodles,dry_goods,pantry,0,2026-08-22,2026-W34,2027-02-16,1,2026-08-24,2,pack,5.03,receipt_ocr,used,,2026-09-27,36,0,34
+E00108,Mdc6f5a52,Tomatoes,vegetables,fridge,0,2026-08-22,2026-W34,,0,,1.5,kg,2.94,receipt_ocr,used,,2026-08-24,2,0,
+E00109,M1a202cae,White bread loaf,bread,pantry,0,2026-08-22,2026-W34,2026-08-28,1,,1,loaf,3.32,receipt_ocr,used,,2026-08-26,4,0,
+E00110,M1a202cae,White bread loaf,bread,pantry,0,2026-08-22,2026-W34,2026-08-27,1,2026-08-22,1,loaf,3.38,receipt_ocr,discarded,spoiled,2026-08-25,3,1,3
+E00111,M6a08aa17,Eggs (10),eggs,pantry,0,2026-08-23,2026-W34,2026-09-16,1,,2,tray,6.30,manual,discarded,disliked,2026-09-16,24,0,
+E00112,M1a202cae,Ikan kembung,seafood,fridge,1,2026-08-23,2026-W34,,0,,0.5,kg,10.15,receipt_ocr,used,,2026-08-24,1,0,
+E00113,M1a202cae,Kangkung,vegetables,fridge,0,2026-08-23,2026-W34,,0,,1,bunch,2.69,receipt_ocr,used,,2026-08-24,1,0,
+E00114,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-24,2026-W35,,0,,1,bowl,0.14,manual,used,,2026-08-25,1,0,
+E00115,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-08-26,2026-W35,,0,,1,kg,11.26,receipt_ocr,used,,2026-08-28,2,0,
+E00116,M2c15e85b,Cooked rice (leftover),cooked_rice,fridge,1,2026-08-26,2026-W35,,0,,1,bowl,0.07,manual,used,,2026-08-28,2,0,
+E00117,M6a08aa17,Fresh milk 1L,dairy,fridge,1,2026-08-26,2026-W35,2026-08-31,1,2026-08-27,1,bottle,6.56,receipt_ocr,discarded,spoiled,2026-08-30,4,1,3
+E00118,M1a202cae,White bread loaf,bread,pantry,0,2026-08-26,2026-W35,2026-09-02,1,2026-08-28,1,loaf,4.02,manual,discarded,spoiled,2026-08-31,5,1,3
+E00119,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-08-29,2026-W35,,0,,1,kg,15.09,receipt_ocr,used,,2026-08-30,1,0,
+E00120,M1a202cae,Ikan kembung,seafood,fridge,1,2026-08-29,2026-W35,,0,,1,kg,10.25,receipt_ocr,discarded,spoiled,2026-08-30,1,1,
+E00121,M1a202cae,White bread loaf,bread,pantry,0,2026-08-29,2026-W35,2026-09-03,1,,1,loaf,3.43,manual,discarded,spoiled,2026-09-03,5,1,
+E00122,M2c15e85b,Bananas,fruit,pantry,0,2026-08-30,2026-W35,,0,,1,comb,5.23,manual,used,,2026-08-31,1,0,
+E00123,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-08-30,2026-W35,2026-09-05,1,,1,bottle,6.73,receipt_ocr,used,,2026-09-02,3,0,
+E00124,M1a202cae,Kangkung,vegetables,fridge,0,2026-08-30,2026-W35,,0,,1,bunch,1.85,receipt_ocr,used,,2026-09-03,4,0,
+E00125,Mdc6f5a52,White bread loaf,bread,pantry,0,2026-08-30,2026-W35,2026-09-05,1,,1,loaf,3.94,receipt_ocr,used,,2026-08-31,1,0,
+E00126,M6a08aa17,Cheese slices,dairy,fridge,1,2026-09-01,2026-W36,2026-09-11,1,2026-09-03,2,pack,7.79,receipt_ocr,used,,2026-09-05,4,0,2
+E00127,M2c15e85b,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-01,2026-W36,,0,,1,bowl,1.05,manual,used,,2026-09-02,1,0,
+E00128,M1a202cae,Leftover curry,leftovers,fridge,1,2026-09-01,2026-W36,,0,,1,container,1.87,manual,used,,2026-09-02,1,0,
+E00129,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-02,2026-W36,,0,,2,bowl,1.41,manual,used,,2026-09-03,1,0,
+E00130,M2c15e85b,Eggs (10),eggs,pantry,0,2026-09-02,2026-W36,2026-09-26,1,2026-09-04,1,tray,5.90,receipt_ocr,used,,2026-09-09,7,0,5
+E00131,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-09-03,2026-W36,2026-09-09,1,2026-09-04,1,bottle,6.68,receipt_ocr,used,,2026-09-09,6,0,5
+E00132,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-05,2026-W36,,0,,2,bowl,0.55,manual,used,,2026-09-07,2,0,
+E00133,M2c15e85b,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-05,2026-W36,,0,,1,bowl,1.36,manual,used,,2026-09-06,1,0,
+E00134,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-09-05,2026-W36,2026-09-15,1,2026-09-06,2,bottle,7.39,manual,discarded,forgot,2026-09-14,9,1,8
+E00135,M2c15e85b,Kangkung,vegetables,fridge,0,2026-09-05,2026-W36,,0,,1,bunch,2.45,manual,discarded,spoiled,2026-09-09,4,1,
+E00136,M1a202cae,Roti canai frozen,bread,freezer,0,2026-09-05,2026-W36,2026-09-27,1,2026-09-06,1,pack,8.99,receipt_ocr,used,,2026-09-07,2,0,1
+E00137,M1a202cae,Sawi,vegetables,fridge,0,2026-09-05,2026-W36,,0,,1,bunch,3.26,receipt_ocr,discarded,disliked,2026-09-11,6,0,
+E00138,M2c15e85b,White bread loaf,bread,pantry,0,2026-09-05,2026-W36,2026-09-12,1,2026-09-05,1,loaf,3.95,receipt_ocr,used,,2026-09-10,5,0,5
+E00139,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-09-06,2026-W36,,0,,1,kg,11.62,receipt_ocr,used,,2026-09-07,1,0,
+E00140,M1a202cae,Sawi,vegetables,fridge,0,2026-09-06,2026-W36,,0,,1,bunch,2.04,receipt_ocr,used,,2026-09-09,3,0,
+E00142,M1a202cae,Eggs (10),eggs,pantry,0,2026-09-09,2026-W37,2026-10-02,1,,2,tray,4.78,manual,used,,2026-09-21,12,0,
+E00143,M6a08aa17,Tomatoes,vegetables,fridge,0,2026-09-09,2026-W37,,0,,1.5,kg,2.25,receipt_ocr,discarded,spoiled,2026-09-18,9,1,
+E00144,M1a202cae,White bread loaf,bread,pantry,0,2026-09-09,2026-W37,2026-09-14,1,2026-09-09,2,loaf,2.59,receipt_ocr,used,,2026-09-11,2,0,2
+E00145,M1a202cae,Bananas,fruit,pantry,0,2026-09-10,2026-W37,,0,,1,comb,3.24,receipt_ocr,discarded,spoiled,2026-09-14,4,1,
+E00146,Mdc6f5a52,Kangkung,vegetables,fridge,0,2026-09-10,2026-W37,,0,,2,bunch,2.46,receipt_ocr,used,,2026-09-11,1,0,
+E00147,M1a202cae,Yoghurt cup,dairy,fridge,1,2026-09-10,2026-W37,2026-09-23,1,2026-09-12,2,cup,2.51,manual,used,,2026-09-21,11,0,9
+E00148,M6a08aa17,Cheese slices,dairy,fridge,1,2026-09-12,2026-W37,2026-09-21,1,2026-09-12,1,pack,5.63,receipt_ocr,used,,2026-09-15,3,0,3
+E00149,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-12,2026-W37,,0,,1,bowl,1.03,manual,used,,2026-09-13,1,0,
+E00150,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-12,2026-W37,,0,,1,bowl,1.18,manual,discarded,spoiled,2026-09-15,3,1,
+E00151,M1a202cae,Fresh milk 1L,dairy,fridge,1,2026-09-12,2026-W37,2026-09-20,1,2026-09-14,1,bottle,7.49,receipt_ocr,used,,2026-09-16,4,0,2
+E00152,M2c15e85b,Fresh milk 1L,dairy,fridge,1,2026-09-12,2026-W37,2026-09-20,1,2026-09-14,1,bottle,6.83,receipt_ocr,discarded,spoiled,2026-09-18,6,1,4
+E00153,M6a08aa17,Ikan kembung,seafood,fridge,1,2026-09-12,2026-W37,,0,,0.5,kg,10.56,receipt_ocr,used,,2026-09-13,1,0,
+E00154,M1a202cae,White bread loaf,bread,pantry,0,2026-09-12,2026-W37,2026-09-16,1,,2,loaf,3.80,manual,used,,2026-09-15,3,0,
+E00155,M1a202cae,Yoghurt cup,dairy,fridge,1,2026-09-12,2026-W37,2026-09-22,1,2026-09-12,1,cup,2.17,manual,discarded,spoiled,2026-09-20,8,1,8
+E00156,Mdc6f5a52,Bananas,fruit,pantry,0,2026-09-13,2026-W37,,0,,1,comb,3.53,manual,discarded,disliked,2026-09-18,5,0,
+E00157,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-09-13,2026-W37,,0,,0.5,kg,10.80,receipt_ocr,used,,2026-09-14,1,0,
+E00158,M1a202cae,Leftover curry,leftovers,fridge,1,2026-09-13,2026-W37,,0,,1,container,2.60,manual,used,,2026-09-14,1,0,
+E00159,M2c15e85b,Instant noodles,dry_goods,pantry,0,2026-09-16,2026-W38,2027-04-11,1,2026-09-18,2,pack,3.68,receipt_ocr,used,,2026-10-19,33,0,31
+E00160,Mdc6f5a52,Kangkung,vegetables,fridge,0,2026-09-16,2026-W38,,0,,1,bunch,1.83,receipt_ocr,used,,2026-09-18,2,0,
+E00161,Mdc6f5a52,Sawi,vegetables,fridge,0,2026-09-16,2026-W38,,0,,1,bunch,1.96,receipt_ocr,used,,2026-09-18,2,0,
+E00162,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-09-17,2026-W38,2026-09-21,1,,1.5,kg,14.13,manual,used,,2026-09-18,1,0,
+E00163,M6a08aa17,Leftover curry,leftovers,fridge,1,2026-09-17,2026-W38,,0,,1,container,1.93,manual,used,,2026-09-18,1,0,
+E00164,M6a08aa17,Yoghurt cup,dairy,fridge,1,2026-09-17,2026-W38,2026-09-23,1,2026-09-17,1,cup,2.76,receipt_ocr,used,,2026-09-20,3,0,3
+E00165,Mdc6f5a52,Beef slices,raw_meat,freezer,1,2026-09-19,2026-W38,2026-11-02,1,,1,pack,13.37,manual,used,,2026-09-27,8,0,
+E00166,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-09-19,2026-W38,,0,,1,kg,13.98,receipt_ocr,discarded,spoiled,2026-09-22,3,1,
+E00167,M1a202cae,Kangkung,vegetables,fridge,0,2026-09-19,2026-W38,,0,,1,bunch,2.78,receipt_ocr,used,,2026-09-20,1,0,
+E00168,M1a202cae,Leftover curry,leftovers,fridge,1,2026-09-19,2026-W38,,0,,1,container,2.64,manual,used,,2026-09-21,2,0,
+E00169,M1a202cae,White bread loaf,bread,pantry,0,2026-09-19,2026-W38,2026-09-23,1,2026-09-21,1,loaf,2.74,receipt_ocr,used,,2026-09-23,4,0,2
+E00170,M6a08aa17,White bread loaf,bread,pantry,0,2026-09-19,2026-W38,2026-09-25,1,2026-09-20,1,loaf,3.90,receipt_ocr,used,,2026-09-22,3,0,2
+E00171,M1a202cae,Eggs (10),eggs,pantry,0,2026-09-20,2026-W38,2026-10-04,1,,1,tray,4.90,receipt_ocr,used,,2026-09-21,1,0,
+E00172,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-09-20,2026-W38,2026-09-24,1,2026-09-22,1,bottle,6.77,manual,used,,2026-09-22,2,0,0
+E00173,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-21,2026-W39,,0,,2,bowl,0.80,manual,discarded,forgot,2026-09-25,4,1,
+E00174,Mdc6f5a52,Leftover curry,leftovers,fridge,1,2026-09-21,2026-W39,,0,,1,container,0.47,manual,discarded,spoiled,2026-09-22,1,1,
+E00175,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-23,2026-W39,,0,,1,bowl,0.39,manual,used,,2026-09-24,1,0,
+E00176,M6a08aa17,Eggs (10),eggs,pantry,0,2026-09-23,2026-W39,2026-10-20,1,,2,tray,5.82,manual,used,,2026-10-11,18,0,
+E00177,M6a08aa17,Fresh milk 1L,dairy,fridge,1,2026-09-23,2026-W39,2026-10-01,1,2026-09-23,2,bottle,6.01,manual,used,,2026-09-29,6,0,6
+E00178,M6a08aa17,White bread loaf,bread,pantry,0,2026-09-23,2026-W39,2026-09-30,1,2026-09-25,1,loaf,2.61,receipt_ocr,discarded,spoiled,2026-09-29,6,1,4
+E00179,M1a202cae,Leftover curry,leftovers,fridge,1,2026-09-24,2026-W39,,0,,2,container,5.75,manual,discarded,forgot,2026-09-26,2,1,
+E00180,M2c15e85b,Bananas,fruit,pantry,0,2026-09-26,2026-W39,,0,,2,comb,5.22,manual,used,,2026-09-30,4,0,
+E00181,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-26,2026-W39,,0,,1,bowl,0.45,manual,used,,2026-09-28,2,0,
+E00182,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-09-26,2026-W39,2026-10-03,1,,1,bottle,6.61,receipt_ocr,discarded,disliked,2026-10-03,7,0,
+E00183,M2c15e85b,Sawi,vegetables,fridge,0,2026-09-26,2026-W39,,0,,1,bunch,2.23,receipt_ocr,discarded,spoiled,2026-10-01,5,1,
+E00184,M1a202cae,White bread loaf,bread,pantry,0,2026-09-26,2026-W39,2026-09-29,1,2026-09-28,1,loaf,2.53,receipt_ocr,discarded,spoiled,2026-09-29,3,1,1
+E00185,M1a202cae,White bread loaf,bread,pantry,0,2026-09-26,2026-W39,2026-10-02,1,,1,loaf,4.14,receipt_ocr,discarded,spoiled,2026-10-01,5,1,
+E00186,M6a08aa17,Chicken (whole),raw_meat,fridge,1,2026-09-27,2026-W39,,0,,1.5,kg,12.45,receipt_ocr,used,,2026-09-28,1,0,
+E00187,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-28,2026-W40,,0,,1,bowl,0.83,manual,used,,2026-09-29,1,0,
+E00188,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-09-28,2026-W40,,0,,1,bowl,0.18,manual,discarded,forgot,2026-10-02,4,1,
+E00189,M6a08aa17,Chicken (whole),raw_meat,fridge,1,2026-09-30,2026-W40,2026-10-02,1,,0.5,kg,13.85,receipt_ocr,used,,2026-10-01,1,0,
+E00190,M1a202cae,Eggs (10),eggs,pantry,0,2026-09-30,2026-W40,2026-10-18,1,,1,tray,4.99,receipt_ocr,used,,2026-10-14,14,0,
+E00191,M1a202cae,Kangkung,vegetables,fridge,0,2026-09-30,2026-W40,,0,,2,bunch,1.78,receipt_ocr,used,,2026-10-02,2,0,
+E00192,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-10-01,2026-W40,2026-10-06,1,,1,bottle,6.71,manual,used,,2026-10-02,1,0,
+E00193,Mdc6f5a52,Leftover curry,leftovers,fridge,1,2026-10-02,2026-W40,,0,,1,container,2.52,manual,used,,2026-10-04,2,0,
+E00194,M1a202cae,Bananas,fruit,pantry,0,2026-10-03,2026-W40,,0,,1,comb,3.23,manual,used,,2026-10-06,3,0,
+E00195,M1a202cae,Bananas,fruit,pantry,0,2026-10-03,2026-W40,,0,,2,comb,5.00,receipt_ocr,used,,2026-10-09,6,0,
+E00196,M6a08aa17,Cheese slices,dairy,fridge,1,2026-10-03,2026-W40,2026-10-20,1,,1,pack,6.27,manual,used,,2026-10-04,1,0,
+E00197,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-03,2026-W40,,0,,1,bowl,0.12,manual,used,,2026-10-04,1,0,
+E00198,Mdc6f5a52,Eggs (10),eggs,pantry,0,2026-10-03,2026-W40,2026-10-20,1,,1,tray,4.53,receipt_ocr,used,,2026-10-07,4,0,
+E00199,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-10-03,2026-W40,2026-10-12,1,,1,bottle,6.38,manual,used,,2026-10-04,1,0,
+E00200,Mdc6f5a52,Kangkung,vegetables,fridge,0,2026-10-03,2026-W40,,0,,1,bunch,2.52,manual,used,,2026-10-04,1,0,
+E00202,M1a202cae,White bread loaf,bread,pantry,0,2026-10-03,2026-W40,2026-10-06,1,2026-10-03,2,loaf,3.08,receipt_ocr,discarded,spoiled,2026-10-06,3,1,3
+E00203,M1a202cae,White bread loaf,bread,pantry,0,2026-10-03,2026-W40,2026-10-10,1,2026-10-03,1,loaf,3.58,receipt_ocr,used,,2026-10-06,3,0,3
+E00204,Mdc6f5a52,Yoghurt cup,dairy,fridge,1,2026-10-04,2026-W40,2026-10-09,1,2026-10-05,1,cup,2.63,manual,used,,2026-10-07,3,0,2
+E00205,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-05,2026-W41,,0,,2,bowl,0.07,manual,discarded,spoiled,2026-10-08,3,1,
+E00206,M1a202cae,Chicken (whole),raw_meat,fridge,1,2026-10-06,2026-W41,,0,,1.5,kg,14.48,receipt_ocr,used,,2026-10-08,2,0,
+E00207,Mdc6f5a52,Instant noodles,dry_goods,pantry,0,2026-10-06,2026-W41,2027-02-13,1,2026-10-08,1,pack,4.28,manual,used,,2026-10-15,9,0,7
+E00208,Mdc6f5a52,Eggs (10),eggs,pantry,0,2026-10-07,2026-W41,2026-10-23,1,2026-10-09,1,tray,4.65,manual,used,,2026-10-18,11,0,9
+E00209,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-08,2026-W41,,0,,1,bowl,1.29,manual,discarded,spoiled,2026-10-11,3,1,
+E00210,M1a202cae,Tomatoes,vegetables,fridge,0,2026-10-08,2026-W41,,0,,1,kg,4.13,manual,used,,2026-10-14,6,0,
+E00211,M6a08aa17,Eggs (10),eggs,pantry,0,2026-10-10,2026-W41,2026-10-28,1,2026-10-10,1,tray,4.58,receipt_ocr,used,,2026-10-25,15,0,15
+E00213,Mdc6f5a52,Tomatoes,vegetables,fridge,0,2026-10-10,2026-W41,,0,,0.5,kg,2.74,receipt_ocr,used,,2026-10-14,4,0,
+E00214,M1a202cae,White bread loaf,bread,pantry,0,2026-10-10,2026-W41,2026-10-13,1,2026-10-12,1,loaf,2.63,receipt_ocr,used,,2026-10-12,2,0,0
+E00215,M2c15e85b,Leftover curry,leftovers,fridge,1,2026-10-11,2026-W41,,0,,2,container,3.29,manual,used,,2026-10-14,3,0,
+E00216,M1a202cae,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-13,2026-W42,,0,,2,bowl,0.87,manual,used,,2026-10-16,3,0,
+E00217,M1a202cae,Kangkung,vegetables,fridge,0,2026-10-13,2026-W42,,0,,2,bunch,2.08,receipt_ocr,used,,2026-10-14,1,0,
+E00218,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-10-14,2026-W42,2026-10-18,1,,1,kg,11.06,manual,used,,2026-10-16,2,0,
+E00219,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-10-14,2026-W42,2026-10-20,1,,2,bottle,6.20,manual,used,,2026-10-20,6,0,
+E00220,M6a08aa17,Ikan kembung,seafood,fridge,1,2026-10-14,2026-W42,,0,,1,kg,13.14,manual,used,,2026-10-16,2,0,
+E00221,M2c15e85b,Yoghurt cup,dairy,fridge,1,2026-10-14,2026-W42,2026-10-21,1,2026-10-14,2,cup,2.27,receipt_ocr,used,,2026-10-15,1,0,1
+E00222,M6a08aa17,Kangkung,vegetables,fridge,0,2026-10-15,2026-W42,,0,,1,bunch,1.97,receipt_ocr,used,,2026-10-17,2,0,
+E00224,Mdc6f5a52,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-17,2026-W42,,0,,1,bowl,0.91,manual,used,,2026-10-18,1,0,
+E00225,M2c15e85b,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-17,2026-W42,,0,,2,bowl,0.49,manual,used,,2026-10-19,2,0,
+E00226,Mdc6f5a52,Fresh milk 1L,dairy,fridge,1,2026-10-17,2026-W42,2026-10-26,1,2026-10-19,1,bottle,6.77,receipt_ocr,used,,2026-10-23,6,0,4
+E00227,M1a202cae,Instant noodles,dry_goods,pantry,0,2026-10-17,2026-W42,2027-05-01,1,2026-10-18,1,pack,5.48,receipt_ocr,used,,2026-10-20,3,0,2
+E00228,M6a08aa17,White bread loaf,bread,pantry,0,2026-10-17,2026-W42,2026-10-24,1,2026-10-18,1,loaf,3.72,manual,discarded,forgot,2026-10-23,6,1,5
+E00229,M6a08aa17,Chicken (whole),raw_meat,fridge,1,2026-10-18,2026-W42,2026-10-22,1,,1.5,kg,10.34,receipt_ocr,used,,2026-10-20,2,0,
+E00230,M1a202cae,Kangkung,vegetables,fridge,0,2026-10-18,2026-W42,,0,,1,bunch,2.10,receipt_ocr,used,,2026-10-21,3,0,
+E00232,M1a202cae,Tomatoes,vegetables,fridge,0,2026-10-18,2026-W42,,0,,1.5,kg,3.59,receipt_ocr,used,,2026-10-21,3,0,
+E00233,M6a08aa17,Bananas,fruit,pantry,0,2026-10-20,2026-W43,,0,,2,comb,5.27,receipt_ocr,discarded,spoiled,2026-10-24,4,1,
+E00234,Mdc6f5a52,Chicken (whole),raw_meat,fridge,1,2026-10-21,2026-W43,,0,,1.5,kg,15.82,receipt_ocr,used,,2026-10-23,2,0,
+E00235,Mdc6f5a52,Kangkung,vegetables,fridge,0,2026-10-21,2026-W43,,0,,1,bunch,2.90,receipt_ocr,used,,2026-10-23,2,0,
+E00238,M6a08aa17,Cooked rice (leftover),cooked_rice,fridge,1,2026-10-23,2026-W43,,0,,2,bowl,1.03,manual,used,,2026-10-25,2,0,

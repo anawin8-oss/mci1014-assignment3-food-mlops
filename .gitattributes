@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.joblib binary
+*.zip binary
+*.png binary

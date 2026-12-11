@@ -1,0 +1,172 @@
+{
+  "release_id": "UFFA-FE-v1.1.0",
+  "dataset_sha256": "6c56a2262ecae86eed8303dcaf83ca9445d9d605830c67af83abf76fa6e66ad1",
+  "rows": 230,
+  "label_positive_share": 0.2,
+  "imbalance_ratio_negative_to_positive": 4.0,
+  "members": {
+    "M1a202cae": {
+      "rows": 98,
+      "share": 0.426,
+      "wasted": 22,
+      "waste_rate": 0.224,
+      "high_risk_share": 0.439
+    },
+    "M2c15e85b": {
+      "rows": 21,
+      "share": 0.091,
+      "wasted": 5,
+      "waste_rate": 0.238,
+      "high_risk_share": 0.524
+    },
+    "M6a08aa17": {
+      "rows": 47,
+      "share": 0.204,
+      "wasted": 11,
+      "waste_rate": 0.234,
+      "high_risk_share": 0.617
+    },
+    "Mdc6f5a52": {
+      "rows": 64,
+      "share": 0.278,
+      "wasted": 8,
+      "waste_rate": 0.125,
+      "high_risk_share": 0.562
+    }
+  },
+  "member_share_max_to_min": 4.68,
+  "member_waste_rate_range": [
+    0.125,
+    0.238
+  ],
+  "categories": {
+    "bread": {
+      "rows": 29,
+      "share": 0.126,
+      "wasted": 9,
+      "waste_rate": 0.31,
+      "high_risk_share": 0.0,
+      "ai_allowed": true
+    },
+    "cooked_rice": {
+      "rows": 38,
+      "share": 0.165,
+      "wasted": 8,
+      "waste_rate": 0.211,
+      "high_risk_share": 1.0,
+      "ai_allowed": true
+    },
+    "dairy": {
+      "rows": 36,
+      "share": 0.157,
+      "wasted": 8,
+      "waste_rate": 0.222,
+      "high_risk_share": 1.0,
+      "ai_allowed": true
+    },
+    "dry_goods": {
+      "rows": 8,
+      "share": 0.035,
+      "wasted": 0,
+      "waste_rate": 0.0,
+      "high_risk_share": 0.0,
+      "ai_allowed": false
+    },
+    "eggs": {
+      "rows": 13,
+      "share": 0.057,
+      "wasted": 2,
+      "waste_rate": 0.154,
+      "high_risk_share": 0.0,
+      "ai_allowed": false
+    },
+    "fruit": {
+      "rows": 17,
+      "share": 0.074,
+      "wasted": 6,
+      "waste_rate": 0.353,
+      "high_risk_share": 0.0,
+      "ai_allowed": false
+    },
+    "leftovers": {
+      "rows": 17,
+      "share": 0.074,
+      "wasted": 4,
+      "waste_rate": 0.235,
+      "high_risk_share": 1.0,
+      "ai_allowed": false
+    },
+    "raw_meat": {
+      "rows": 22,
+      "share": 0.096,
+      "wasted": 2,
+      "waste_rate": 0.091,
+      "high_risk_share": 1.0,
+      "ai_allowed": true
+    },
+    "seafood": {
+      "rows": 6,
+      "share": 0.026,
+      "wasted": 1,
+      "waste_rate": 0.167,
+      "high_risk_share": 1.0,
+      "ai_allowed": false
+    },
+    "vegetables": {
+      "rows": 44,
+      "share": 0.191,
+      "wasted": 6,
+      "waste_rate": 0.136,
+      "high_risk_share": 0.0,
+      "ai_allowed": true
+    }
+  },
+  "categories_rules_only": [
+    "dry_goods",
+    "eggs",
+    "fruit",
+    "leftovers",
+    "seafood"
+  ],
+  "storage": {
+    "freezer": {
+      "rows": 3,
+      "share": 0.013,
+      "wasted": 0,
+      "waste_rate": 0.0,
+      "high_risk_share": 0.667
+    },
+    "fridge": {
+      "rows": 161,
+      "share": 0.7,
+      "wasted": 29,
+      "waste_rate": 0.18,
+      "high_risk_share": 0.727
+    },
+    "pantry": {
+      "rows": 66,
+      "share": 0.287,
+      "wasted": 17,
+      "waste_rate": 0.258,
+      "high_risk_share": 0.0
+    }
+  },
+  "entry_source": {
+    "manual": {
+      "rows": 116,
+      "share": 0.504,
+      "wasted": 23,
+      "waste_rate": 0.198,
+      "high_risk_share": 0.647
+    },
+    "receipt_ocr": {
+      "rows": 114,
+      "share": 0.496,
+      "wasted": 23,
+      "waste_rate": 0.202,
+      "high_risk_share": 0.386
+    }
+  },
+  "min_events_for_ai": 20,
+  "note": "member_id is pseudonymous; this report is for the S3 maintainer only and is never shown to members"
+}

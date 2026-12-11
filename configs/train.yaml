@@ -1,0 +1,99 @@
+# MCI1014 Assignment 3 - experiment and packaging configuration (single source of truth).
+# Every value here is recorded (with this file's SHA-256) in each run, the registry and the model card.
+# The thresholds in `acceptance` were fixed BEFORE the test weeks were evaluated (see docs/experiment_plan.md §6).
+
+project: uffa-waste-risk
+decision_supported: >-
+  A1 US-01 / AC-01 - order the daily use-first list. ARCH-06 gives each newly confirmed item a
+  waste-before-use risk so likely-to-be-wasted items are shown earlier. ARCH-05 (Safety Rule Engine)
+  keeps sole control of dates and the "Check before use" label.
+
+dataset:
+  release_id: UFFA-FE-v1.1.0
+  path: data/controlled_dataset_v1.1.0.csv
+  sha256: 6c56a2262ecae86eed8303dcaf83ca9445d9d605830c67af83abf76fa6e66ad1
+  manifest: data/dataset_manifest_v1.1.0.json
+  fairness_report: data/fairness_report_v1.1.0.json
+  source_repository: https://github.com/anawin8-oss/mci1014-assignment2-food-dataops
+  source_commit: 31dbce8c975b5f2234ff5c1815be9dcd37da9fff
+  synthetic: true
+
+target: wasted_before_use          # 1 = spoiled / expired / forgot (A2 label definition)
+
+# Only fields known when the item is confirmed into the inventory (prediction time).
+features:
+  categorical: [category, storage, entry_source]
+  numeric: [is_high_risk, has_printed_date, log_days_to_printed_expiry, quantity, price_rm]
+  derived_from_request:
+    is_high_risk: category in high_risk_categories (A2 contract list, never taken from the caller)
+    has_printed_date: printed_expiry_date is present
+    log_days_to_printed_expiry: log(1 + clip(printed_expiry_date - purchase_date, 0, 365)); 0 when no printed date
+excluded_fields:
+  outcome: post-purchase result (leakage)
+  discard_reason: post-purchase result (leakage)
+  outcome_date: post-purchase result (leakage)
+  days_to_outcome: post-purchase result (leakage) - see leakage probe EXP-04
+  days_open_to_outcome: post-purchase result (leakage)
+  opened_date: recorded after purchase and only when opened before the outcome (leakage risk)
+  member_id: no per-person profiling (A2 data card §4, CR-002); used only for the fairness slice
+  item_name: 19 values, several with 1 row; category carries the same information more stably
+  event_id: identifier, no meaning
+  purchase_week: used for the split only
+  unit: determined by item; duplicates category
+
+high_risk_categories: [raw_meat, seafood, cooked_rice, dairy, leftovers]
+# A2 data card §4: categories with < 20 events stay rules-only (no AI score is served)
+rules_only_categories: [seafood, dry_goods, eggs, fruit, leftovers]
+
+split:
+  method: temporal_by_purchase_week
+  development_weeks: [2026-W27, 2026-W38]   # inclusive range, weeks 1-12 of the log
+  test_weeks: [2026-W39, 2026-W43]          # inclusive range, last 5 weeks, evaluated once
+  cv:
+    method: forward_chaining              # train on all earlier weeks, validate on the next block
+    validation_blocks:
+      - [2026-W33, 2026-W34]
+      - [2026-W35, 2026-W36]
+      - [2026-W37, 2026-W38]
+
+seed: 20261218        # used by the random forest (EXP-03) and the bootstrap confidence intervals
+
+experiments:
+  - id: EXP-01
+    role: baseline
+    model: category_rate
+    params: {smoothing_strength: 2}
+  - id: EXP-02
+    role: candidate
+    model: logistic_regression
+    params: {C: 0.5, class_weight: balanced, max_iter: 1000, solver: lbfgs}
+  - id: EXP-03
+    role: alternative_candidate
+    model: random_forest
+    params: {n_estimators: 300, min_samples_leaf: 5, class_weight: balanced}
+  - id: EXP-04
+    role: leakage_probe
+    model: logistic_regression
+    params: {C: 0.5, class_weight: balanced, max_iter: 1000, solver: lbfgs}
+    extra_features: [days_to_outcome]
+    note: deliberately leaky run to prove the leakage guard; must never be selected
+
+metrics:
+  primary: average_precision        # PR-AUC for the wasted class (label is 80/20 imbalanced)
+  critical:
+    - recall_wasted                 # share of wasted items flagged at the operating threshold
+    - flag_rate                     # share of all items flagged (use-first list burden)
+  operating_threshold_rule: highest score threshold whose development (out-of-fold) recall_wasted >= 0.70
+  bootstrap_resamples: 2000
+
+acceptance:                          # minimum quality gate for the selected model on the test weeks
+  min_average_precision_lift: 1.20   # AP / prevalence of the test weeks
+  min_recall_wasted: 0.70
+  max_flag_rate: 0.60
+  max_high_risk_recall_gap: 0.20     # high-risk recall may not be more than 0.20 below overall recall
+  candidate_must_beat_baseline_dev_ap_by: 0.02
+
+package:
+  model_name: uffa-waste-risk
+  model_version: 1.0.0
+  directory: models/uffa-waste-risk/1.0.0
