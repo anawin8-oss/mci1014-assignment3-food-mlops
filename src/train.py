@@ -190,20 +190,33 @@ def acceptance(sel: dict, cfg: dict, slices: dict) -> dict:
     return {"checks": checks, "result": "PASS" if all(c["pass"] for c in checks.values()) else "FAIL"}
 
 
-def error_cases(df_test: pd.DataFrame, score: np.ndarray, threshold: float, rules_only) -> pd.DataFrame:
+def capacity_threshold(sweep: list[dict], max_flag_rate: float = 0.40) -> float:
+    """Threshold for a usable use-first list: best development recall while flagging <= 40% of items."""
+    ok = [s for s in sweep if s["flag_rate"] <= max_flag_rate]
+    return max(ok, key=lambda s: s["recall_wasted"])["threshold"] if ok else max(s["threshold"] for s in sweep)
+
+
+def error_cases(df_test: pd.DataFrame, score: np.ndarray, threshold: float, cap_thr: float, rules_only) -> pd.DataFrame:
+    """Every test error at the operating threshold and at a usable list size, ranked by risk."""
     t = df_test.copy()
     t["waste_risk"] = np.round(score, 4)
-    t["flagged"] = score >= threshold
+    t["risk_rank"] = pd.Series(-score).rank(method="min").astype(int).to_numpy()
+    t["flagged_at_operating_threshold"] = score >= threshold
+    t["flagged_at_usable_list_size"] = score >= cap_thr
     t["served_by_model"] = ~t["category"].isin(rules_only)
-    t["error_type"] = np.where((t.wasted_before_use == 1) & ~t.flagged, "false_negative (missed waste)",
-                      np.where((t.wasted_before_use == 0) & t.flagged, "false_positive (needless flag)", "correct"))
+
+    def kind(flag):
+        return np.where((t.wasted_before_use == 1) & ~flag, "missed waste (FN)",
+                        np.where((t.wasted_before_use == 0) & flag, "needless flag (FP)", "correct"))
+    t["error_at_operating_threshold"] = kind(t["flagged_at_operating_threshold"])
+    t["error_at_usable_list_size"] = kind(t["flagged_at_usable_list_size"])
     cols = ["event_id", "item_name", "category", "is_high_risk", "storage", "purchase_date", "printed_expiry_date",
-            "quantity", "price_rm", "entry_source", "served_by_model", "waste_risk", "flagged", "wasted_before_use",
-            "discard_reason", "days_to_outcome", "error_type"]
-    t = t[t.error_type != "correct"][cols]
-    t["_order"] = np.where(t.error_type.str.startswith("false_negative"), 0, 1)
-    t = t.sort_values(["_order", "is_high_risk", "waste_risk"], ascending=[True, False, True])
-    return t.drop(columns="_order")
+            "quantity", "price_rm", "entry_source", "served_by_model", "waste_risk", "risk_rank",
+            "wasted_before_use", "discard_reason", "days_to_outcome", "error_at_operating_threshold",
+            "error_at_usable_list_size"]
+    t = t[(t.error_at_operating_threshold != "correct") | (t.error_at_usable_list_size != "correct")][cols]
+    t["_o"] = np.where(t.wasted_before_use == 1, 0, 1)
+    return t.sort_values(["_o", "is_high_risk", "risk_rank"], ascending=[True, False, False]).drop(columns="_o")
 
 
 def run(cfg: dict, write: bool, allow_dirty: bool) -> dict:
@@ -345,8 +358,15 @@ def run(cfg: dict, write: bool, allow_dirty: bool) -> dict:
     write_json(REPORTS / "latency_and_size.json", {
         eid: {"latency_ms_median_single_item": r["latency_ms_median"],
               "model_size_kb": round(len(joblib_bytes(r["model"])) / 1024, 2)} for eid, r in results.items()})
-    error_cases(df_test, sel["test_score"], sel["threshold"], rules_only).to_csv(
+    cap = capacity_threshold(sel["dev_sweep"])
+    error_cases(df_test, sel["test_score"], sel["threshold"], cap, rules_only).to_csv(
         REPORTS / "error_analysis.csv", index=False, lineterminator="\n")
+    write_json(REPORTS / "usable_list_size_check.json", {
+        "note": "the selected model at a usable list size (threshold from development, flag rate <= 0.40); "
+                "diagnostic only - the pre-set operating rule (recall >= 0.70) is what the gate uses",
+        "threshold": cap,
+        **{eid: metrics_at(y_test, r["test_score"], capacity_threshold(r["dev_sweep"]))
+           for eid, r in results.items() if r["spec"]["role"] in ("baseline", "candidate")}})
 
     new_file = not RUNS_CSV.exists()
     with open(RUNS_CSV, "a", newline="", encoding="utf-8") as f:
