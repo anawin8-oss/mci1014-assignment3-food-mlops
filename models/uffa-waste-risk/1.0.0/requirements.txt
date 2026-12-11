@@ -1,0 +1,8 @@
+# Python 3.12 or 3.13. Exact pins: the packaged model is a scikit-learn pickle and must be loaded
+# with the same scikit-learn version it was saved with.
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==2.5.3
+joblib==1.6.0
+PyYAML==6.0.3
+pytest==9.1.1

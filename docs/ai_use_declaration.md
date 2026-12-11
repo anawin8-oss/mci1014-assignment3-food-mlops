@@ -26,7 +26,7 @@
 **Revised by the AI before adoption (visible in git history):**
 - The first error analysis listed only errors at the operating threshold. That hid the real failure, because the baseline flags 97% of items there. The analysis was extended to a usable list size (commit "Error analysis: …").
 - The leakage probe's first rejection text said its score was "implausibly high". The measured AP (0.258) was not that high, so the reason was rewritten to state what the run actually showed.
-- The first full run (`RUN-…-f0ea49e`) is kept in `experiments/experiment_runs.csv`. The second run (`RUN-…-97ad6bc`) only added reports, and its metrics are identical.
+- All three full runs are kept in `experiments/experiment_runs.csv`. Each later run followed a code change that did not touch the model: `RUN-…-97ad6bc` added the extra error-analysis reports, and `RUN-…-8ec64bc` (the registered run) fixed a missing-folder bug and added the docs. All three gave identical metrics and the same model checksum (`0b2906c4…`).
 
 **Not adopted:** *(add any AI suggestion you decide against)*
 

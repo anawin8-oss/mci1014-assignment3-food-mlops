@@ -1,0 +1,94 @@
+{
+  "EXP-01": {
+    "type": "category_rate",
+    "overall_rate": 0.1941,
+    "rates": {
+      "bread": 0.1828,
+      "cooked_rice": 0.1567,
+      "dairy": 0.2892,
+      "dry_goods": 0.0485,
+      "eggs": 0.2388,
+      "fruit": 0.3592,
+      "leftovers": 0.1592,
+      "raw_meat": 0.1327,
+      "seafood": 0.1983,
+      "vegetables": 0.1497
+    }
+  },
+  "EXP-02": {
+    "type": "logistic_coefficients_standardised",
+    "values": {
+      "onehot__category_dairy": 0.6311,
+      "onehot__category_fruit": 0.467,
+      "onehot__category_dry_goods": -0.4337,
+      "onehot__category_eggs": 0.3039,
+      "numeric__log_days_to_printed_expiry": -0.2936,
+      "onehot__storage_pantry": 0.2792,
+      "onehot__category_cooked_rice": -0.2773,
+      "onehot__storage_freezer": -0.2581,
+      "onehot__category_raw_meat": -0.223,
+      "onehot__category_vegetables": -0.2145,
+      "onehot__category_leftovers": -0.1997,
+      "onehot__category_bread": -0.1468,
+      "numeric__has_printed_date": 0.1368,
+      "numeric__quantity": -0.0984,
+      "onehot__category_seafood": 0.0856,
+      "numeric__price_rm": -0.0655,
+      "onehot__entry_source_receipt_ocr": -0.0514,
+      "onehot__entry_source_manual": 0.0439,
+      "numeric__is_high_risk": 0.0409,
+      "onehot__storage_fridge": -0.0287
+    }
+  },
+  "EXP-03": {
+    "type": "random_forest_impurity_importance",
+    "values": {
+      "numeric__price_rm": 0.3495,
+      "numeric__log_days_to_printed_expiry": 0.1724,
+      "numeric__quantity": 0.0732,
+      "onehot__category_fruit": 0.0532,
+      "onehot__category_dairy": 0.0452,
+      "onehot__entry_source_receipt_ocr": 0.0408,
+      "onehot__storage_pantry": 0.0369,
+      "onehot__category_vegetables": 0.0337,
+      "numeric__has_printed_date": 0.033,
+      "onehot__entry_source_manual": 0.033,
+      "numeric__is_high_risk": 0.0309,
+      "onehot__storage_fridge": 0.0272,
+      "onehot__category_cooked_rice": 0.0186,
+      "onehot__category_leftovers": 0.0184,
+      "onehot__category_raw_meat": 0.0148,
+      "onehot__category_bread": 0.014,
+      "onehot__category_eggs": 0.003,
+      "onehot__category_dry_goods": 0.0022,
+      "onehot__category_seafood": 0.0,
+      "onehot__storage_freezer": 0.0
+    }
+  },
+  "EXP-04": {
+    "type": "logistic_coefficients_standardised",
+    "values": {
+      "numeric__log_days_to_printed_expiry": -1.2772,
+      "numeric__days_to_outcome": 1.0387,
+      "onehot__category_dairy": 0.7737,
+      "onehot__category_dry_goods": -0.7098,
+      "onehot__category_fruit": 0.4734,
+      "numeric__has_printed_date": 0.429,
+      "onehot__category_cooked_rice": -0.4185,
+      "onehot__category_vegetables": -0.3705,
+      "onehot__category_bread": 0.3549,
+      "onehot__storage_freezer": -0.3109,
+      "onehot__storage_pantry": 0.2859,
+      "onehot__category_leftovers": -0.2599,
+      "numeric__price_rm": -0.225,
+      "numeric__is_high_risk": 0.21,
+      "onehot__category_eggs": 0.146,
+      "numeric__quantity": -0.133,
+      "onehot__category_seafood": 0.0611,
+      "onehot__category_raw_meat": -0.0523,
+      "onehot__entry_source_receipt_ocr": -0.0263,
+      "onehot__entry_source_manual": 0.0244,
+      "onehot__storage_fridge": 0.0232
+    }
+  }
+}

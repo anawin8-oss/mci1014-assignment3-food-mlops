@@ -5,7 +5,7 @@
 | **Model** | `uffa-waste-risk` version **1.0.0**, experiment EXP-01 (category waste-rate baseline) |
 | **Artifact** | `models/uffa-waste-risk/1.0.0/model.joblib`, SHA-256 `0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e` (0.55 KB) |
 | **Package** | `MANIFEST.json` (file checksums, preprocessing reference), `inference_contract.json` (contract 1.0.0), `requirements.txt`, `environment.json` |
-| **Registry** | `metadata/selected_model.json`: run `RUN-20261211T083642-97ad6bc`, code commit `97ad6bc`, dataset `UFFA-FE-v1.1.0` (`6c56a226…6ad1`), config `6a9433ee…037d`, split `51c8ee07…9de4`, seed 20261218 |
+| **Registry** | `metadata/selected_model.json`: run `RUN-20261211T084212-8ec64bc`, code commit `8ec64bc`, dataset `UFFA-FE-v1.1.0` (`6c56a226…6ad1`), config `6a9433ee…037d`, split `51c8ee07…9de4`, seed 20261218 |
 | **Owner** | S3 App maintainer: Anawin Chorungreang (KCA26006). Data owner: S1 Household grocery planner |
 | **Approval authority** | S3 together with S1 (A2 contract `change_approval_rule`). Recorded with `python -m src.approve` in `metadata/approval_log.json` |
 | **Status** | **Rejected by the acceptance gate** (G3 minimum quality: AQ-1 and AQ-3 fail). Lifecycle `rejected_by_quality_gate`. Recommended owner decision: **NO-GO** for DevOps integration (`docs/readiness_recommendation.md`) |

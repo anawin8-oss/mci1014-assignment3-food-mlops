@@ -1,0 +1,47 @@
+{
+  "model_name": "uffa-waste-risk",
+  "entries": [
+    {
+      "experiment_id": "EXP-01",
+      "role": "baseline",
+      "model": "category_rate",
+      "status": "selected",
+      "reason": "kept as the reference model because the candidate did not beat it; selection is not acceptance - see the quality gate",
+      "run_id": "RUN-20261211T084212-8ec64bc",
+      "packaged_version": "1.0.0"
+    },
+    {
+      "experiment_id": "EXP-02",
+      "role": "candidate",
+      "model": "logistic_regression",
+      "status": "rejected",
+      "reason": "development AP gain over baseline is -0.021, below the required 0.02; no evidence it ranks wasted items better, and it is harder to explain",
+      "run_id": "RUN-20261211T084212-8ec64bc",
+      "packaged_version": null
+    },
+    {
+      "experiment_id": "EXP-03",
+      "role": "alternative_candidate",
+      "model": "random_forest",
+      "status": "rejected",
+      "reason": "exploratory alternative; development AP 0.1631 vs baseline 0.2164; less interpretable",
+      "run_id": "RUN-20261211T084212-8ec64bc",
+      "packaged_version": null
+    },
+    {
+      "experiment_id": "EXP-04",
+      "role": "leakage_probe",
+      "model": "logistic_regression",
+      "status": "rejected",
+      "reason": "rejected by design: uses post-outcome field(s) [days_to_outcome] that do not exist when an item is confirmed; its development AP 0.2581 shows how leakage inflates results",
+      "run_id": "RUN-20261211T084212-8ec64bc",
+      "packaged_version": null
+    }
+  ],
+  "current_candidate": {
+    "version": "1.0.0",
+    "sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "lifecycle_state": "rejected_by_quality_gate",
+    "approval": "PENDING_OWNER_REVIEW"
+  }
+}

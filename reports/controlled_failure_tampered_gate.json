@@ -1,0 +1,26 @@
+{
+  "gate": "uffa-waste-risk acceptance gate",
+  "checked_utc": "2026-12-11T08:44:00+00:00",
+  "package": "/tmp/tmpjdo__76j/tampered_package",
+  "model": "uffa-waste-risk==1.0.0",
+  "checks": {
+    "G1 package integrity": {
+      "pass": false,
+      "detail": "model checksum 538dca926e2ec3a2b7216149ca247c12dbcafb64df653ebfcb9235ef70566aaa does not match {'manifest': '0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e', 'registry': '0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e'}; refusing to unpickle"
+    },
+    "G2 identity and lineage": {
+      "pass": true,
+      "dataset_sha256": true,
+      "config_sha256": true,
+      "split_sha256": true,
+      "preprocessing_reference_unchanged": true,
+      "code_commit_in_history": true,
+      "training_code_committed_at_run": true
+    }
+  },
+  "reasons": [
+    "G1 package integrity failed: model checksum 538dca926e2ec3a2b7216149ca247c12dbcafb64df653ebfcb9235ef70566aaa does not match {'manifest': '0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e', 'registry': '0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e'}; refusing to unpickle. Model was not loaded; G3 not evaluated."
+  ],
+  "human_approval": "none recorded (PENDING_OWNER_REVIEW)",
+  "verdict": "BLOCKED"
+}

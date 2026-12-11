@@ -1,0 +1,46 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/mci1014-assignment3-food-mlops
+plugins: anyio-4.15.1, platformdirs-4.13.5
+[1mcollecting ... [0mcollected 31 items
+
+tests/test_contract.py::test_t2_valid_served_item_returns_contract_compliant_score [32mPASSED[0m[32m [  3%][0m
+tests/test_contract.py::test_t2_high_risk_item_always_carries_check_before_use [32mPASSED[0m[32m [  6%][0m
+tests/test_contract.py::test_t2_rules_only_category_is_never_scored [32mPASSED[0m[32m [  9%][0m
+tests/test_contract.py::test_t2_same_request_same_answer [32mPASSED[0m[32m          [ 12%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[blank_storage] [32mPASSED[0m[32m [ 16%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[boolean_quantity] [32mPASSED[0m[32m [ 19%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[expiry_before_purchase] [32mPASSED[0m[32m [ 22%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[impossible_date] [32mPASSED[0m[32m [ 25%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[missing_purchase_date] [32mPASSED[0m[32m [ 29%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[nan_price] [32mPASSED[0m[32m [ 32%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[negative_price] [32mPASSED[0m[32m [ 35%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[non_iso_date] [32mPASSED[0m[32m [ 38%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[not_an_object] [32mPASSED[0m[32m [ 41%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[personal_field_member_name] [32mPASSED[0m[32m [ 45%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[unknown_category] [32mPASSED[0m[32m [ 48%][0m
+tests/test_contract.py::test_t2_invalid_input_fails_safely_before_scoring[zero_quantity] [32mPASSED[0m[32m [ 51%][0m
+tests/test_contract.py::test_t2_invalid_request_cli_exit_code_and_message [32mPASSED[0m[32m [ 54%][0m
+tests/test_controlled_failure.py::test_cf1_tampered_model_is_refused_before_unpickling [32mPASSED[0m[32m [ 58%][0m
+tests/test_controlled_failure.py::test_cf1_gate_blocks_tampered_package [32mPASSED[0m[32m [ 61%][0m
+tests/test_controlled_failure.py::test_cf2_malformed_input_is_blocked_end_to_end [32mPASSED[0m[32m [ 64%][0m
+tests/test_controlled_failure.py::test_cf3_changed_dataset_stops_training [32mPASSED[0m[32m [ 67%][0m
+tests/test_model_loading.py::test_t1_model_loads_and_predicts_in_a_new_process [32mPASSED[0m[32m [ 70%][0m
+tests/test_model_loading.py::test_t1_package_identity_agrees_everywhere [32mPASSED[0m[32m [ 74%][0m
+tests/test_model_loading.py::test_t1_batch_requests_in_new_process [32mPASSED[0m[32m [ 77%][0m
+tests/test_model_quality.py::test_t3_recorded_quality_recomputes_from_the_package [32mPASSED[0m[32m [ 80%][0m
+tests/test_model_quality.py::test_t3_minimum_quality_threshold_verdict_is_enforced [32mPASSED[0m[32m [ 83%][0m
+tests/test_model_quality.py::test_t3_acceptance_rules_on_known_cases [32mPASSED[0m[33m [ 87%][0m
+tests/test_reproducibility_and_lineage.py::test_t5_retraining_reproduces_the_registered_results [32mPASSED[0m[33m [ 90%][0m
+tests/test_reproducibility_and_lineage.py::test_t5_no_excluded_or_outcome_field_is_a_feature [32mPASSED[0m[33m [ 93%][0m
+tests/test_reproducibility_and_lineage.py::test_t5_split_is_temporal_and_disjoint [32mPASSED[0m[33m [ 96%][0m
+tests/test_reproducibility_and_lineage.py::test_t5_experiment_log_links_to_registry [32mPASSED[0m[33m [100%][0m
+
+[33m=============================== warnings summary ===============================[0m
+tests/test_model_quality.py::test_t3_minimum_quality_threshold_verdict_is_enforced
+  tests/test_model_quality.py:33: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_t3_minimum_quality_threshold_verdict_is_enforced(packaged, registry, cfg, record_property):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/claude/mci1014-assignment3-food-mlops/reports/pytest-junit.xml -
+[33m======================== [32m31 passed[0m, [33m[1m1 warning[0m[33m in 18.00s[0m[33m ========================[0m

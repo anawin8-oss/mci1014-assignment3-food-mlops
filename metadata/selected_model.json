@@ -1,0 +1,130 @@
+{
+  "model": {
+    "name": "uffa-waste-risk",
+    "version": "1.0.0",
+    "sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "kind": "category_rate",
+    "experiment_id": "EXP-01",
+    "size_kb": 0.55
+  },
+  "package": {
+    "directory": "models/uffa-waste-risk/1.0.0",
+    "manifest_sha256": "86a90202205548ae56b22069c5a323da655a32e76db6d04e4e3a4f0c87aab57a",
+    "inference_contract": "models/uffa-waste-risk/1.0.0/inference_contract.json",
+    "contract_version": "1.0.0",
+    "dependencies": "requirements.txt",
+    "requirements_sha256": "ac80158d11b8b72a0ba93e6d6ee4595866f4f47427ebc93c72863a69892a154e"
+  },
+  "experiment_run": {
+    "run_id": "RUN-20261211T084212-8ec64bc",
+    "started_utc": "2026-12-11T08:42:04+00:00",
+    "finished_utc": "2026-12-11T08:42:12+00:00",
+    "runs_csv": "experiments/experiment_runs.csv",
+    "config": "configs/train.yaml",
+    "config_sha256": "6a9433ee1bb3ac6f241f7fd6400c306daec927105494eebc61e9e97d950f037d",
+    "seed": 20261218,
+    "split_sha256": "51c8ee077af722d1e5ba59463a5f05052a0b73f3bf637c282ab139db484a9de4",
+    "reports": "reports/"
+  },
+  "dataset": {
+    "release_id": "UFFA-FE-v1.1.0",
+    "path": "data/controlled_dataset_v1.1.0.csv",
+    "sha256": "6c56a2262ecae86eed8303dcaf83ca9445d9d605830c67af83abf76fa6e66ad1",
+    "source_repository": "https://github.com/anawin8-oss/mci1014-assignment2-food-dataops",
+    "source_commit": "31dbce8c975b5f2234ff5c1815be9dcd37da9fff",
+    "synthetic": true
+  },
+  "code": {
+    "commit": "8ec64bc03040e566030afc82f6bc360b81e76004",
+    "uncommitted_changes": false,
+    "paths_checked": [
+      "src",
+      "configs"
+    ],
+    "note": "commit of the training code; the artifacts are committed in a later commit"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3"
+  },
+  "metrics": {
+    "primary": "average_precision",
+    "test": {
+      "n": 60,
+      "positives": 13,
+      "prevalence": 0.2167,
+      "average_precision": 0.2562,
+      "average_precision_lift": 1.182,
+      "roc_auc": 0.5466,
+      "threshold": 0.130327,
+      "recall_wasted": 1.0,
+      "precision_wasted": 0.2241,
+      "flag_rate": 0.9667,
+      "tp": 13,
+      "fp": 45,
+      "fn": 0,
+      "tn": 2
+    },
+    "dev_oof": {
+      "n": 86,
+      "positives": 17,
+      "prevalence": 0.1977,
+      "average_precision": 0.2164,
+      "average_precision_lift": 1.095,
+      "roc_auc": 0.4757,
+      "threshold": 0.130327,
+      "recall_wasted": 0.7059,
+      "precision_wasted": 0.1818,
+      "flag_rate": 0.7674,
+      "tp": 12,
+      "fp": 54,
+      "fn": 5,
+      "tn": 15
+    },
+    "test_predictions_sha256": "19b8ffe8ae8af4599e46c4404fd94eda8f9d60c888b5c19ca27a3d11cb102565"
+  },
+  "quality_gate": {
+    "checks": {
+      "AQ-1 average_precision_lift": {
+        "value": 1.182,
+        "rule": ">= 1.2",
+        "pass": false
+      },
+      "AQ-2 recall_wasted": {
+        "value": 1.0,
+        "rule": ">= 0.7",
+        "pass": true
+      },
+      "AQ-3 flag_rate": {
+        "value": 0.9667,
+        "rule": "<= 0.6",
+        "pass": false
+      },
+      "AQ-4 high_risk_recall_gap": {
+        "value": 0.0,
+        "rule": "<= 0.2",
+        "pass": true
+      }
+    },
+    "result": "FAIL"
+  },
+  "lifecycle_state": "rejected_by_quality_gate",
+  "approval": {
+    "status": "PENDING_OWNER_REVIEW",
+    "approval_authority": "S3 App maintainer with S1 Household grocery planner",
+    "decided_by": null,
+    "decided_utc": null,
+    "decision": null,
+    "record": "metadata/approval_log.json (written by python -m src.approve)"
+  },
+  "owner": {
+    "model_owner": "S3 App maintainer - Anawin Chorungreang (KCA26006)",
+    "data_owner": "S1 Household grocery planner"
+  },
+  "model_card": "docs/model_card.md"
+}

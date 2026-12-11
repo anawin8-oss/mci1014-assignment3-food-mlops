@@ -1,0 +1,63 @@
+{
+  "finished_utc": "2026-12-11T08:44:02+00:00",
+  "all_steps_as_expected": true,
+  "model_acceptance_verdict": "BLOCKED",
+  "steps": [
+    {
+      "step": "Reproducibility: retrain and compare with registry",
+      "command": "python3 -m src.train --check",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "as_expected": true,
+      "output": "reproducibility_check.txt"
+    },
+    {
+      "step": "Automated tests (T1-T5, CF-1..CF-3)",
+      "command": "python3 -m pytest -v -p no:cacheprovider --junitxml=reports/pytest-junit.xml",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "as_expected": true,
+      "output": "pytest_output.txt"
+    },
+    {
+      "step": "Clean inference: valid request",
+      "command": "python3 -m src.predict --request examples/valid_request.json",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "as_expected": true,
+      "output": "inference_valid.json"
+    },
+    {
+      "step": "Clean inference: batch incl. rules-only item",
+      "command": "python3 -m src.predict --request examples/batch_requests.json",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "as_expected": true,
+      "output": "inference_batch.json"
+    },
+    {
+      "step": "Controlled failure: malformed request is rejected",
+      "command": "python3 -m src.predict --request examples/invalid_request.json",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "as_expected": true,
+      "output": "controlled_failure_invalid_request.json"
+    },
+    {
+      "step": "Controlled failure: tampered model blocks acceptance",
+      "command": "python3 -m src.gate --package /tmp/tmpjdo__76j/tampered_package --expect BLOCKED --out reports/controlled_failure_tampered_gate.json",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "as_expected": true,
+      "output": "controlled_failure_tampered_gate.txt"
+    },
+    {
+      "step": "Acceptance gate on the packaged model (verdict recorded)",
+      "command": "python3 -m src.gate --junit reports/pytest-junit.xml --record-only",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "as_expected": true,
+      "output": "acceptance_gate.txt"
+    }
+  ]
+}

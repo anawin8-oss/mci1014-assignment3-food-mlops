@@ -1,0 +1,202 @@
+{
+  "run_id": "RUN-20261211T084212-8ec64bc",
+  "split_sha256": "51c8ee077af722d1e5ba59463a5f05052a0b73f3bf637c282ab139db484a9de4",
+  "experiments": {
+    "EXP-01": {
+      "role": "baseline",
+      "model": "category_rate",
+      "dev_oof": {
+        "n": 86,
+        "positives": 17,
+        "prevalence": 0.1977,
+        "average_precision": 0.2164,
+        "average_precision_lift": 1.095,
+        "roc_auc": 0.4757,
+        "threshold": 0.130327,
+        "recall_wasted": 0.7059,
+        "precision_wasted": 0.1818,
+        "flag_rate": 0.7674,
+        "tp": 12,
+        "fp": 54,
+        "fn": 5,
+        "tn": 15
+      },
+      "test": {
+        "n": 60,
+        "positives": 13,
+        "prevalence": 0.2167,
+        "average_precision": 0.2562,
+        "average_precision_lift": 1.182,
+        "roc_auc": 0.5466,
+        "threshold": 0.130327,
+        "recall_wasted": 1.0,
+        "precision_wasted": 0.2241,
+        "flag_rate": 0.9667,
+        "tp": 13,
+        "fp": 45,
+        "fn": 0,
+        "tn": 2
+      },
+      "latency_ms_median": 0.421,
+      "status": "selected",
+      "reason": "kept as the reference model because the candidate did not beat it; selection is not acceptance - see the quality gate"
+    },
+    "EXP-02": {
+      "role": "candidate",
+      "model": "logistic_regression",
+      "dev_oof": {
+        "n": 86,
+        "positives": 17,
+        "prevalence": 0.1977,
+        "average_precision": 0.1954,
+        "average_precision_lift": 0.988,
+        "roc_auc": 0.4169,
+        "threshold": 0.382527,
+        "recall_wasted": 0.7059,
+        "precision_wasted": 0.169,
+        "flag_rate": 0.8256,
+        "tp": 12,
+        "fp": 59,
+        "fn": 5,
+        "tn": 10
+      },
+      "test": {
+        "n": 60,
+        "positives": 13,
+        "prevalence": 0.2167,
+        "average_precision": 0.2121,
+        "average_precision_lift": 0.979,
+        "roc_auc": 0.4943,
+        "threshold": 0.382527,
+        "recall_wasted": 1.0,
+        "precision_wasted": 0.2453,
+        "flag_rate": 0.8833,
+        "tp": 13,
+        "fp": 40,
+        "fn": 0,
+        "tn": 7
+      },
+      "latency_ms_median": 5.075,
+      "status": "rejected",
+      "reason": "development AP gain over baseline is -0.021, below the required 0.02; no evidence it ranks wasted items better, and it is harder to explain"
+    },
+    "EXP-03": {
+      "role": "alternative_candidate",
+      "model": "random_forest",
+      "dev_oof": {
+        "n": 86,
+        "positives": 17,
+        "prevalence": 0.1977,
+        "average_precision": 0.1631,
+        "average_precision_lift": 0.825,
+        "roc_auc": 0.3589,
+        "threshold": 0.38521,
+        "recall_wasted": 0.7059,
+        "precision_wasted": 0.1875,
+        "flag_rate": 0.7442,
+        "tp": 12,
+        "fp": 52,
+        "fn": 5,
+        "tn": 17
+      },
+      "test": {
+        "n": 60,
+        "positives": 13,
+        "prevalence": 0.2167,
+        "average_precision": 0.1954,
+        "average_precision_lift": 0.902,
+        "roc_auc": 0.4427,
+        "threshold": 0.38521,
+        "recall_wasted": 0.9231,
+        "precision_wasted": 0.2353,
+        "flag_rate": 0.85,
+        "tp": 12,
+        "fp": 39,
+        "fn": 1,
+        "tn": 8
+      },
+      "latency_ms_median": 12.5,
+      "status": "rejected",
+      "reason": "exploratory alternative; development AP 0.1631 vs baseline 0.2164; less interpretable"
+    },
+    "EXP-04": {
+      "role": "leakage_probe",
+      "model": "logistic_regression",
+      "dev_oof": {
+        "n": 86,
+        "positives": 17,
+        "prevalence": 0.1977,
+        "average_precision": 0.2581,
+        "average_precision_lift": 1.306,
+        "roc_auc": 0.526,
+        "threshold": 0.382865,
+        "recall_wasted": 0.7059,
+        "precision_wasted": 0.1935,
+        "flag_rate": 0.7209,
+        "tp": 12,
+        "fp": 50,
+        "fn": 5,
+        "tn": 19
+      },
+      "test": {
+        "n": 60,
+        "positives": 13,
+        "prevalence": 0.2167,
+        "average_precision": 0.3262,
+        "average_precision_lift": 1.505,
+        "roc_auc": 0.7152,
+        "threshold": 0.382865,
+        "recall_wasted": 1.0,
+        "precision_wasted": 0.3095,
+        "flag_rate": 0.7,
+        "tp": 13,
+        "fp": 29,
+        "fn": 0,
+        "tn": 18
+      },
+      "latency_ms_median": 2.428,
+      "status": "rejected",
+      "reason": "rejected by design: uses post-outcome field(s) [days_to_outcome] that do not exist when an item is confirmed; its development AP 0.2581 shows how leakage inflates results"
+    }
+  },
+  "selected": "EXP-01",
+  "candidate_dev_ap_gain": -0.021,
+  "acceptance": {
+    "checks": {
+      "AQ-1 average_precision_lift": {
+        "value": 1.182,
+        "rule": ">= 1.2",
+        "pass": false
+      },
+      "AQ-2 recall_wasted": {
+        "value": 1.0,
+        "rule": ">= 0.7",
+        "pass": true
+      },
+      "AQ-3 flag_rate": {
+        "value": 0.9667,
+        "rule": "<= 0.6",
+        "pass": false
+      },
+      "AQ-4 high_risk_recall_gap": {
+        "value": 0.0,
+        "rule": "<= 0.2",
+        "pass": true
+      }
+    },
+    "result": "FAIL"
+  },
+  "bootstrap": {
+    "selected_test_ap": {
+      "ci90_low": 0.1629,
+      "ci90_high": 0.4067,
+      "resamples_used": 2000
+    },
+    "candidate_minus_baseline_test_ap": {
+      "ci90_low": -0.0859,
+      "ci90_high": -0.0054,
+      "resamples_used": 2000
+    }
+  },
+  "selected_test_predictions_sha256": "19b8ffe8ae8af4599e46c4404fd94eda8f9d60c888b5c19ca27a3d11cb102565"
+}

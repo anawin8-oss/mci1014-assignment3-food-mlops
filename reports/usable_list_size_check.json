@@ -1,0 +1,36 @@
+{
+  "note": "the selected model at a usable list size (threshold from development, flag rate <= 0.40); diagnostic only - the pre-set operating rule (recall >= 0.70) is what the gate uses",
+  "threshold": 0.257353,
+  "EXP-01": {
+    "n": 60,
+    "positives": 13,
+    "prevalence": 0.2167,
+    "average_precision": 0.2562,
+    "average_precision_lift": 1.182,
+    "roc_auc": 0.5466,
+    "threshold": 0.257353,
+    "recall_wasted": 0.0769,
+    "precision_wasted": 0.0769,
+    "flag_rate": 0.2167,
+    "tp": 1,
+    "fp": 12,
+    "fn": 12,
+    "tn": 35
+  },
+  "EXP-02": {
+    "n": 60,
+    "positives": 13,
+    "prevalence": 0.2167,
+    "average_precision": 0.2121,
+    "average_precision_lift": 0.979,
+    "roc_auc": 0.4943,
+    "threshold": 0.515581,
+    "recall_wasted": 0.1538,
+    "precision_wasted": 0.1053,
+    "flag_rate": 0.3167,
+    "tp": 2,
+    "fp": 17,
+    "fn": 11,
+    "tn": 30
+  }
+}

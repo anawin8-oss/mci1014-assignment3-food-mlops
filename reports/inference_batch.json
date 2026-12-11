@@ -1,0 +1,44 @@
+[
+  {
+    "event_ref": "DEMO-002",
+    "is_high_risk": false,
+    "check_before_use": false,
+    "operating_threshold": 0.13032650802434975,
+    "model_name": "uffa-waste-risk",
+    "model_version": "1.0.0",
+    "model_sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "notice": "Waste-risk ranking for the use-first list only. It is not a food-safety judgement: printed dates and the ARCH-05 rules decide the date and the 'Check before use' label.",
+    "mode": "model",
+    "waste_risk": 0.149673,
+    "use_first_flag": true,
+    "risk_band": "high"
+  },
+  {
+    "event_ref": "DEMO-003",
+    "is_high_risk": true,
+    "check_before_use": true,
+    "operating_threshold": 0.13032650802434975,
+    "model_name": "uffa-waste-risk",
+    "model_version": "1.0.0",
+    "model_sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "notice": "Waste-risk ranking for the use-first list only. It is not a food-safety judgement: printed dates and the ARCH-05 rules decide the date and the 'Check before use' label.",
+    "mode": "model",
+    "waste_risk": 0.156723,
+    "use_first_flag": true,
+    "risk_band": "high"
+  },
+  {
+    "event_ref": "DEMO-004",
+    "is_high_risk": true,
+    "check_before_use": true,
+    "operating_threshold": 0.13032650802434975,
+    "model_name": "uffa-waste-risk",
+    "model_version": "1.0.0",
+    "model_sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "notice": "Waste-risk ranking for the use-first list only. It is not a food-safety judgement: printed dates and the ARCH-05 rules decide the date and the 'Check before use' label.",
+    "mode": "rules_only",
+    "waste_risk": null,
+    "use_first_flag": null,
+    "risk_band": "not_scored"
+  }
+]

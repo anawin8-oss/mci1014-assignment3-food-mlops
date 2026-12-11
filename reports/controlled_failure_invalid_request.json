@@ -1,0 +1,10 @@
+{
+  "error": "ContractError",
+  "violations": [
+    "member_name: field not allowed by the contract",
+    "category: 'snack' not in ['dairy', 'bread', 'cooked_rice', 'leftovers', 'raw_meat', 'seafood', 'vegetables', 'fruit', 'eggs', 'dry_goods']",
+    "purchase_date: must be a YYYY-MM-DD string",
+    "quantity: must be > 0 and <= 50",
+    "price_rm: must be between 0 and 200"
+  ]
+}

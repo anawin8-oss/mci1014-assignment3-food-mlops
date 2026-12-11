@@ -3,7 +3,7 @@
 ## Decision: **NO-GO** (for the model). The MLOps pipeline itself is ready to reuse.
 
 **Recommended by:** S3 App maintainer (model owner). **Decision authority:** S3 with S1 co-signing (recorded in `metadata/approval_log.json`).
-**Evidence state:** run `RUN-20261211T083642-97ad6bc`, model SHA-256 `0b2906c4…f63e`, gate result `reports/acceptance_gate.json`.
+**Evidence state:** run `RUN-20261211T084212-8ec64bc`, model SHA-256 `0b2906c4…f63e`, gate result `reports/acceptance_gate.json`.
 
 ### Why NO-GO
 

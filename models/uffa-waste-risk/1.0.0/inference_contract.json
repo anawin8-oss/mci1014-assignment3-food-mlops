@@ -1,0 +1,105 @@
+{
+  "contract_id": "uffa-waste-risk-inference",
+  "contract_version": "1.0.0",
+  "request": {
+    "required": [
+      "category",
+      "storage",
+      "entry_source",
+      "purchase_date",
+      "quantity",
+      "price_rm"
+    ],
+    "optional": [
+      "event_ref",
+      "printed_expiry_date"
+    ],
+    "additional_fields": "rejected (prevents personal fields such as member names or card digits reaching the model)",
+    "fields": {
+      "event_ref": {
+        "type": "string",
+        "max_length": 40,
+        "note": "traceability only, not a feature"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "dairy",
+          "bread",
+          "cooked_rice",
+          "leftovers",
+          "raw_meat",
+          "seafood",
+          "vegetables",
+          "fruit",
+          "eggs",
+          "dry_goods"
+        ]
+      },
+      "storage": {
+        "type": "string",
+        "enum": [
+          "fridge",
+          "freezer",
+          "pantry"
+        ]
+      },
+      "entry_source": {
+        "type": "string",
+        "enum": [
+          "receipt_ocr",
+          "manual"
+        ],
+        "note": "receipt_ocr items must already be planner-confirmed (A1 H1)"
+      },
+      "purchase_date": {
+        "type": "string",
+        "format": "YYYY-MM-DD",
+        "min": "2026-01-01"
+      },
+      "printed_expiry_date": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "YYYY-MM-DD",
+        "rule": ">= purchase_date"
+      },
+      "quantity": {
+        "type": "number",
+        "exclusive_min": 0,
+        "max": 50
+      },
+      "price_rm": {
+        "type": "number",
+        "min": 0,
+        "max": 200
+      }
+    }
+  },
+  "response": {
+    "fields": {
+      "event_ref": "string or null (echo)",
+      "mode": "'model' or 'rules_only'",
+      "waste_risk": "number in [0, 1], or null when mode = rules_only",
+      "use_first_flag": "boolean, or null when mode = rules_only",
+      "risk_band": "'high' | 'normal' | 'not_scored'",
+      "is_high_risk": "boolean (from the A2 high-risk list, not from the caller)",
+      "check_before_use": "boolean, true for every high-risk item (decided by ARCH-05 rules, echoed here)",
+      "operating_threshold": "number",
+      "model_name": "string",
+      "model_version": "string",
+      "model_sha256": "string (64 hex)",
+      "notice": "string"
+    },
+    "invariants": [
+      "the word 'safe' never appears in any response text (A1 AC-04)",
+      "waste_risk is never returned for a rules-only category",
+      "the response never contains a date: dates are owned by ARCH-05"
+    ]
+  },
+  "errors": {
+    "ContractError": "request rejected before scoring; CLI exit code 2 and JSON {'error', 'violations'}",
+    "IntegrityError": "model file checksum differs from manifest/registry; model is NOT unpickled; CLI exit code 3"
+  }
+}

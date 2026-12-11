@@ -1,0 +1,18 @@
+{
+  "EXP-01": {
+    "latency_ms_median_single_item": 0.421,
+    "model_size_kb": 0.55
+  },
+  "EXP-02": {
+    "latency_ms_median_single_item": 5.075,
+    "model_size_kb": 4.09
+  },
+  "EXP-03": {
+    "latency_ms_median_single_item": 12.5,
+    "model_size_kb": 617.44
+  },
+  "EXP-04": {
+    "latency_ms_median_single_item": 2.428,
+    "model_size_kb": 4.2
+  }
+}

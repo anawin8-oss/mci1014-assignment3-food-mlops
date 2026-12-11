@@ -1,0 +1,30 @@
+{
+  "model_name": "uffa-waste-risk",
+  "model_version": "1.0.0",
+  "model_file": "model.joblib",
+  "model_sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+  "serialization": "joblib (pickle) - verify before load",
+  "selected_experiment": "EXP-01",
+  "model_kind": "category_rate",
+  "operating_threshold": 0.13032650802434975,
+  "rules_only_categories": [
+    "seafood",
+    "dry_goods",
+    "eggs",
+    "fruit",
+    "leftovers"
+  ],
+  "preprocessing_reference": {
+    "src/features.py": "75fbdd798aabbdd6b11a1e8b111a0834bedde2b3931de040298fe8c9a5d4d25f",
+    "src/models.py": "baf57c771d5e8ba817997ff79dc5405c3405a3b913bb701de619adaaf00db345",
+    "src/contract.py": "d725dae88c2f1d20248a86f35481c71ab76c4c6e37b0d61a76ae8f92549d387e"
+  },
+  "files": {
+    "environment.json": "c88c394cc987d55395efa319bfec4bf1c7cdde7f902e2e0449f428a599c6ab0c",
+    "inference_contract.json": "ddfab7322647df9ee82754516dd835c7d82bdf99b9d0a6eeb183cbe6440d4e69",
+    "model.joblib": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "requirements.txt": "ac80158d11b8b72a0ba93e6d6ee4595866f4f47427ebc93c72863a69892a154e"
+  },
+  "built_utc": "2026-12-11T08:42:12+00:00",
+  "run_id": "RUN-20261211T084212-8ec64bc"
+}

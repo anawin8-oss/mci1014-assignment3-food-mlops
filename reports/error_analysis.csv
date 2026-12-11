@@ -1,0 +1,58 @@
+event_id,item_name,category,is_high_risk,storage,purchase_date,printed_expiry_date,quantity,price_rm,entry_source,served_by_model,waste_risk,risk_rank,wasted_before_use,discard_reason,days_to_outcome,error_at_operating_threshold,error_at_usable_list_size
+E00173,Cooked rice (leftover),cooked_rice,1,fridge,2026-09-21,,2.0,0.8,manual,True,0.1567,31,1,forgot,4,correct,missed waste (FN)
+E00188,Cooked rice (leftover),cooked_rice,1,fridge,2026-09-28,,1.0,0.18,manual,True,0.1567,31,1,forgot,4,correct,missed waste (FN)
+E00205,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-05,,2.0,0.07,manual,True,0.1567,31,1,spoiled,3,correct,missed waste (FN)
+E00209,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-08,,1.0,1.29,manual,True,0.1567,31,1,spoiled,3,correct,missed waste (FN)
+E00174,Leftover curry,leftovers,1,fridge,2026-09-21,,1.0,0.47,manual,False,0.1592,27,1,spoiled,1,correct,missed waste (FN)
+E00179,Leftover curry,leftovers,1,fridge,2026-09-24,,2.0,5.75,manual,False,0.1592,27,1,forgot,2,correct,missed waste (FN)
+E00183,Sawi,vegetables,0,fridge,2026-09-26,,1.0,2.23,receipt_ocr,True,0.1497,43,1,spoiled,5,correct,missed waste (FN)
+E00178,White bread loaf,bread,0,pantry,2026-09-23,2026-09-30,1.0,2.61,receipt_ocr,True,0.1828,20,1,spoiled,6,correct,missed waste (FN)
+E00184,White bread loaf,bread,0,pantry,2026-09-26,2026-09-29,1.0,2.53,receipt_ocr,True,0.1828,20,1,spoiled,3,correct,missed waste (FN)
+E00185,White bread loaf,bread,0,pantry,2026-09-26,2026-10-02,1.0,4.14,receipt_ocr,True,0.1828,20,1,spoiled,5,correct,missed waste (FN)
+E00202,White bread loaf,bread,0,pantry,2026-10-03,2026-10-06,2.0,3.08,receipt_ocr,True,0.1828,20,1,spoiled,3,correct,missed waste (FN)
+E00228,White bread loaf,bread,0,pantry,2026-10-17,2026-10-24,1.0,3.72,manual,True,0.1828,20,1,forgot,6,correct,missed waste (FN)
+E00186,Chicken (whole),raw_meat,1,fridge,2026-09-27,,1.5,12.45,receipt_ocr,True,0.1327,53,0,,1,needless flag (FP),correct
+E00189,Chicken (whole),raw_meat,1,fridge,2026-09-30,2026-10-02,0.5,13.85,receipt_ocr,True,0.1327,53,0,,1,needless flag (FP),correct
+E00206,Chicken (whole),raw_meat,1,fridge,2026-10-06,,1.5,14.48,receipt_ocr,True,0.1327,53,0,,2,needless flag (FP),correct
+E00218,Chicken (whole),raw_meat,1,fridge,2026-10-14,2026-10-18,1.0,11.06,manual,True,0.1327,53,0,,2,needless flag (FP),correct
+E00229,Chicken (whole),raw_meat,1,fridge,2026-10-18,2026-10-22,1.5,10.34,receipt_ocr,True,0.1327,53,0,,2,needless flag (FP),correct
+E00234,Chicken (whole),raw_meat,1,fridge,2026-10-21,,1.5,15.82,receipt_ocr,True,0.1327,53,0,,2,needless flag (FP),correct
+E00175,Cooked rice (leftover),cooked_rice,1,fridge,2026-09-23,,1.0,0.39,manual,True,0.1567,31,0,,1,needless flag (FP),correct
+E00181,Cooked rice (leftover),cooked_rice,1,fridge,2026-09-26,,1.0,0.45,manual,True,0.1567,31,0,,2,needless flag (FP),correct
+E00187,Cooked rice (leftover),cooked_rice,1,fridge,2026-09-28,,1.0,0.83,manual,True,0.1567,31,0,,1,needless flag (FP),correct
+E00197,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-03,,1.0,0.12,manual,True,0.1567,31,0,,1,needless flag (FP),correct
+E00216,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-13,,2.0,0.87,manual,True,0.1567,31,0,,3,needless flag (FP),correct
+E00224,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-17,,1.0,0.91,manual,True,0.1567,31,0,,1,needless flag (FP),correct
+E00225,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-17,,2.0,0.49,manual,True,0.1567,31,0,,2,needless flag (FP),correct
+E00238,Cooked rice (leftover),cooked_rice,1,fridge,2026-10-23,,2.0,1.03,manual,True,0.1567,31,0,,2,needless flag (FP),correct
+E00193,Leftover curry,leftovers,1,fridge,2026-10-02,,1.0,2.52,manual,False,0.1592,27,0,,2,needless flag (FP),correct
+E00215,Leftover curry,leftovers,1,fridge,2026-10-11,,2.0,3.29,manual,False,0.1592,27,0,,3,needless flag (FP),correct
+E00220,Ikan kembung,seafood,1,fridge,2026-10-14,,1.0,13.14,manual,False,0.1983,19,0,,2,needless flag (FP),correct
+E00177,Fresh milk 1L,dairy,1,fridge,2026-09-23,2026-10-01,2.0,6.01,manual,True,0.2892,5,0,,6,needless flag (FP),needless flag (FP)
+E00182,Fresh milk 1L,dairy,1,fridge,2026-09-26,2026-10-03,1.0,6.61,receipt_ocr,True,0.2892,5,0,disliked,7,needless flag (FP),needless flag (FP)
+E00192,Fresh milk 1L,dairy,1,fridge,2026-10-01,2026-10-06,1.0,6.71,manual,True,0.2892,5,0,,1,needless flag (FP),needless flag (FP)
+E00196,Cheese slices,dairy,1,fridge,2026-10-03,2026-10-20,1.0,6.27,manual,True,0.2892,5,0,,1,needless flag (FP),needless flag (FP)
+E00199,Fresh milk 1L,dairy,1,fridge,2026-10-03,2026-10-12,1.0,6.38,manual,True,0.2892,5,0,,1,needless flag (FP),needless flag (FP)
+E00204,Yoghurt cup,dairy,1,fridge,2026-10-04,2026-10-09,1.0,2.63,manual,True,0.2892,5,0,,3,needless flag (FP),needless flag (FP)
+E00219,Fresh milk 1L,dairy,1,fridge,2026-10-14,2026-10-20,2.0,6.2,manual,True,0.2892,5,0,,6,needless flag (FP),needless flag (FP)
+E00221,Yoghurt cup,dairy,1,fridge,2026-10-14,2026-10-21,2.0,2.27,receipt_ocr,True,0.2892,5,0,,1,needless flag (FP),needless flag (FP)
+E00226,Fresh milk 1L,dairy,1,fridge,2026-10-17,2026-10-26,1.0,6.77,receipt_ocr,True,0.2892,5,0,,6,needless flag (FP),needless flag (FP)
+E00191,Kangkung,vegetables,0,fridge,2026-09-30,,2.0,1.78,receipt_ocr,True,0.1497,43,0,,2,needless flag (FP),correct
+E00200,Kangkung,vegetables,0,fridge,2026-10-03,,1.0,2.52,manual,True,0.1497,43,0,,1,needless flag (FP),correct
+E00210,Tomatoes,vegetables,0,fridge,2026-10-08,,1.0,4.13,manual,True,0.1497,43,0,,6,needless flag (FP),correct
+E00213,Tomatoes,vegetables,0,fridge,2026-10-10,,0.5,2.74,receipt_ocr,True,0.1497,43,0,,4,needless flag (FP),correct
+E00217,Kangkung,vegetables,0,fridge,2026-10-13,,2.0,2.08,receipt_ocr,True,0.1497,43,0,,1,needless flag (FP),correct
+E00222,Kangkung,vegetables,0,fridge,2026-10-15,,1.0,1.97,receipt_ocr,True,0.1497,43,0,,2,needless flag (FP),correct
+E00230,Kangkung,vegetables,0,fridge,2026-10-18,,1.0,2.1,receipt_ocr,True,0.1497,43,0,,3,needless flag (FP),correct
+E00232,Tomatoes,vegetables,0,fridge,2026-10-18,,1.5,3.59,receipt_ocr,True,0.1497,43,0,,3,needless flag (FP),correct
+E00235,Kangkung,vegetables,0,fridge,2026-10-21,,1.0,2.9,receipt_ocr,True,0.1497,43,0,,2,needless flag (FP),correct
+E00203,White bread loaf,bread,0,pantry,2026-10-03,2026-10-10,1.0,3.58,receipt_ocr,True,0.1828,20,0,,3,needless flag (FP),correct
+E00214,White bread loaf,bread,0,pantry,2026-10-10,2026-10-13,1.0,2.63,receipt_ocr,True,0.1828,20,0,,2,needless flag (FP),correct
+E00176,Eggs (10),eggs,0,pantry,2026-09-23,2026-10-20,2.0,5.82,manual,False,0.2388,14,0,,18,needless flag (FP),correct
+E00190,Eggs (10),eggs,0,pantry,2026-09-30,2026-10-18,1.0,4.99,receipt_ocr,False,0.2388,14,0,,14,needless flag (FP),correct
+E00198,Eggs (10),eggs,0,pantry,2026-10-03,2026-10-20,1.0,4.53,receipt_ocr,False,0.2388,14,0,,4,needless flag (FP),correct
+E00208,Eggs (10),eggs,0,pantry,2026-10-07,2026-10-23,1.0,4.65,manual,False,0.2388,14,0,,11,needless flag (FP),correct
+E00211,Eggs (10),eggs,0,pantry,2026-10-10,2026-10-28,1.0,4.58,receipt_ocr,False,0.2388,14,0,,15,needless flag (FP),correct
+E00180,Bananas,fruit,0,pantry,2026-09-26,,2.0,5.22,manual,False,0.3592,1,0,,4,needless flag (FP),needless flag (FP)
+E00194,Bananas,fruit,0,pantry,2026-10-03,,1.0,3.23,manual,False,0.3592,1,0,,3,needless flag (FP),needless flag (FP)
+E00195,Bananas,fruit,0,pantry,2026-10-03,,2.0,5.0,receipt_ocr,False,0.3592,1,0,,6,needless flag (FP),needless flag (FP)

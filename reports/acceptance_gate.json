@@ -1,0 +1,78 @@
+{
+  "gate": "uffa-waste-risk acceptance gate",
+  "checked_utc": "2026-12-11T08:44:01+00:00",
+  "package": "models/uffa-waste-risk/1.0.0",
+  "model": "uffa-waste-risk==1.0.0",
+  "checks": {
+    "G1 package integrity": {
+      "pass": true,
+      "model_sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e"
+    },
+    "G2 identity and lineage": {
+      "pass": true,
+      "dataset_sha256": true,
+      "config_sha256": true,
+      "split_sha256": true,
+      "preprocessing_reference_unchanged": true,
+      "code_commit_in_history": true,
+      "training_code_committed_at_run": true
+    },
+    "G3 minimum quality": {
+      "pass": false,
+      "metrics": {
+        "n": 60,
+        "positives": 13,
+        "prevalence": 0.2167,
+        "average_precision": 0.2562,
+        "average_precision_lift": 1.182,
+        "roc_auc": 0.5466,
+        "threshold": 0.130327,
+        "recall_wasted": 1.0,
+        "precision_wasted": 0.2241,
+        "flag_rate": 0.9667,
+        "tp": 13,
+        "fp": 45,
+        "fn": 0,
+        "tn": 2
+      },
+      "checks": {
+        "AQ-1 average_precision_lift": {
+          "value": 1.182,
+          "rule": ">= 1.2",
+          "pass": false
+        },
+        "AQ-2 recall_wasted": {
+          "value": 1.0,
+          "rule": ">= 0.7",
+          "pass": true
+        },
+        "AQ-3 flag_rate": {
+          "value": 0.9667,
+          "rule": "<= 0.6",
+          "pass": false
+        },
+        "AQ-4 high_risk_recall_gap": {
+          "value": 0.0,
+          "rule": "<= 0.2",
+          "pass": true
+        },
+        "recomputed_metrics_match_registry": {
+          "value": true,
+          "rule": "== registry",
+          "pass": true
+        }
+      }
+    },
+    "G4 automated tests": {
+      "tests": 31,
+      "failures_or_errors": 0,
+      "pass": true
+    }
+  },
+  "reasons": [
+    "G3 AQ-1 average_precision_lift = 1.182 violates >= 1.2",
+    "G3 AQ-3 flag_rate = 0.9667 violates <= 0.6"
+  ],
+  "human_approval": "none recorded (PENDING_OWNER_REVIEW)",
+  "verdict": "BLOCKED"
+}
