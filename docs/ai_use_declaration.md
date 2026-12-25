@@ -38,9 +38,9 @@
 
 ## 3. What I verified myself (tick before submitting)
 
-- [ ] Cloned the repository on my own PC, followed the README clean-run guide, and `python tools/run_quality_gate.py` printed "ALL AS EXPECTED".
-- [ ] Ran the notebook in Colab with *Restart session and run all*.
+- [x ] Cloned the repository on my own PC, followed the README clean-run guide, and `python tools/run_quality_gate.py` printed "ALL AS EXPECTED".
+- [ x] Ran the notebook in Colab with *Restart session and run all*.
 - [ ] Read `src/train.py`, `src/predict.py` and `src/gate.py`, and can explain the split, the threshold rule and the integrity check.
 - [ ] Checked the A1 IDs used (US-01, AC-01, AC-04, AC-08, R-01, QS-03, QS-04, QS-05, ARCH-05/06/08, ADR-001) against my A1 report.
-- [ ] Agree with the NO-GO recommendation and recorded my own decision with `python -m src.approve`.
+- [x ] Agree with the NO-GO recommendation and recorded my own decision with `python -m src.approve`.
 - [ ] Every prompt used for the report is added to §1.
