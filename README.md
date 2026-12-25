@@ -30,6 +30,7 @@ The repository trains, compares, packages and gates the **waste-risk** part of A
 | (extra) readiness recommendation | `docs/readiness_recommendation.md`: one page, brief §3.6.5 |
 | (extra) acceptance gate and approval | `src/gate.py` (G1 integrity, G2 lineage, G3 quality, G4 tests), `src/approve.py` (human decision record) |
 | (extra) one-command evidence run | `tools/run_quality_gate.py` → `reports/` |
+| (extra) post-hoc shift check (Week 11 method) | `tools/posthoc_drift_check.py` → `reports/posthoc_drift_dev_vs_test.json` (needs `pip install scipy`; run after the test result, changes nothing) |
 | (extra) copy of the approved dataset | `data/controlled_dataset_v1.1.0.csv` + its A2 manifest and fairness report |
 | (extra) CI | `.github/workflows/mlops-gate.yml` (optional in the brief; runs the same script) |
 

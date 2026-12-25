@@ -31,13 +31,13 @@ Rank newly confirmed food items on the household's use-first list (A1 US-01, AC-
 | Flag rate (AQ-3) | **0.97** ✗ | 0.88 | ≤ 0.60 |
 | High-risk recall gap (AQ-4) | 0.00 ✓ | 0.00 | ≤ 0.20 |
 | Development out-of-fold AP | 0.216 (prevalence 0.198) | 0.195 | candidate must beat baseline by 0.02 |
-| Latency, one item (median) | 0.13 ms | 2.3 ms | |
+| Latency, one item (median) | 0.42 ms | 5.1 ms | (`reports/latency_and_size.json`) |
 
 The candidate's test AP was lower than the baseline's in 90% of bootstrap resamples (difference CI −0.086 to −0.005). To reach 70% recall, the baseline has to flag 97% of items, so the list stops ranking anything. At a usable list size (about 22% flagged) it catches **1 of 13** wasted items (`reports/usable_list_size_check.json`).
 
 ## Limitations
 
-1. **No reliable signal in this data.** Category waste rates move more from week to week than they differ between categories. Development → test: bread 0.18 → 0.71, dairy 0.30 → 0.00, cooked rice 0.15 → 0.33.
+1. **No reliable signal in this data.** Category waste rates are not stable: development → test, bread went 4/22 → 5/7, dairy 8/27 → 0/9, cooked rice 4/26 → 4/12. A post-hoc check (`tools/posthoc_drift_check.py`, run after the test result and changing nothing) found no detectable change in the item mix (category PSI 0.052, inside the range random re-splits produce) or in the overall waste rate (19.4% → 21.7%, Fisher p = 0.71). So the test weeks did not hold different food; category is simply not a stable predictor at this sample size. With ten categories compared, the bread p-value of 0.016 is not proof of drift.
 2. **Synthetic data.** In the A2 generator, waste depends mostly on a random draw of consumption speed. So performance here says little about the real household, in either direction.
 3. **Small test set.** With 13 wasted items, one item moves recall by 0.077. Member slices have 5 to 20 rows.
 4. **Missing prediction-time signals.** The model has no "same item already in stock" feature (the A1 duplicate-bread cause) and does not re-score after opening.

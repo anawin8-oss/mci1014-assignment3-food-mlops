@@ -1,0 +1,117 @@
+{
+  "note": "post-hoc diagnostic; synthetic data; no threshold or verdict depends on it",
+  "input_mix (covariate shift)": {
+    "category": {
+      "psi": 0.052,
+      "noise_95th_percentile": 0.8,
+      "share_of_random_splits_at_least_this_large": 0.989
+    },
+    "storage": {
+      "psi": 0.174,
+      "noise_95th_percentile": 0.246,
+      "share_of_random_splits_at_least_this_large": 0.344
+    },
+    "entry_source": {
+      "psi": 0.006,
+      "noise_95th_percentile": 0.094,
+      "share_of_random_splits_at_least_this_large": 0.638
+    },
+    "has_printed_date": {
+      "psi": 0.008,
+      "noise_95th_percentile": 0.102,
+      "share_of_random_splits_at_least_this_large": 0.653
+    },
+    "is_high_risk": {
+      "psi": 0.002,
+      "noise_95th_percentile": 0.075,
+      "share_of_random_splits_at_least_this_large": 0.888
+    }
+  },
+  "overall_waste_rate (label shift)": {
+    "dev": "33/170",
+    "test": "13/60",
+    "dev_rate": 0.194,
+    "test_rate": 0.217,
+    "fisher_p": 0.71
+  },
+  "waste_rate_within_category (concept drift or noise)": {
+    "bread": {
+      "dev": "4/22",
+      "test": "5/7",
+      "dev_rate": 0.182,
+      "test_rate": 0.714,
+      "fisher_p": 0.016
+    },
+    "cooked_rice": {
+      "dev": "4/26",
+      "test": "4/12",
+      "dev_rate": 0.154,
+      "test_rate": 0.333,
+      "fisher_p": 0.232
+    },
+    "dairy": {
+      "dev": "8/27",
+      "test": "0/9",
+      "dev_rate": 0.296,
+      "test_rate": 0.0,
+      "fisher_p": 0.16
+    },
+    "dry_goods": {
+      "dev": "0/6",
+      "test": "0/2",
+      "dev_rate": 0.0,
+      "test_rate": 0.0,
+      "fisher_p": 1.0
+    },
+    "eggs": {
+      "dev": "2/8",
+      "test": "0/5",
+      "dev_rate": 0.25,
+      "test_rate": 0.0,
+      "fisher_p": 0.487
+    },
+    "fruit": {
+      "dev": "5/13",
+      "test": "1/4",
+      "dev_rate": 0.385,
+      "test_rate": 0.25,
+      "fisher_p": 1.0
+    },
+    "leftovers": {
+      "dev": "2/13",
+      "test": "2/4",
+      "dev_rate": 0.154,
+      "test_rate": 0.5,
+      "fisher_p": 0.219
+    },
+    "raw_meat": {
+      "dev": "2/16",
+      "test": "0/6",
+      "dev_rate": 0.125,
+      "test_rate": 0.0,
+      "fisher_p": 1.0
+    },
+    "seafood": {
+      "dev": "1/5",
+      "test": "0/1",
+      "dev_rate": 0.2,
+      "test_rate": 0.0,
+      "fisher_p": 1.0
+    },
+    "vegetables": {
+      "dev": "5/34",
+      "test": "1/10",
+      "dev_rate": 0.147,
+      "test_rate": 0.1,
+      "fisher_p": 1.0
+    }
+  },
+  "volume": {
+    "weeks": 17,
+    "items_per_week": 13.5,
+    "wasted_per_week": 2.71,
+    "wasted_per_week_served_categories": 1.94,
+    "weeks_to_60_wasted": 22.2,
+    "wasted_items_in_4_weeks": 10.8
+  }
+}
