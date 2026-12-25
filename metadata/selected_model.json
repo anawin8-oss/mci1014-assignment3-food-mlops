@@ -113,13 +113,13 @@
     },
     "result": "FAIL"
   },
-  "lifecycle_state": "rejected_by_quality_gate",
+  "lifecycle_state": "rejected_for_devops_integration",
   "approval": {
-    "status": "PENDING_OWNER_REVIEW",
+    "status": "DECIDED",
     "approval_authority": "S3 App maintainer with S1 Household grocery planner",
-    "decided_by": null,
-    "decided_utc": null,
-    "decision": null,
+    "decided_by": "S3 App maintainer (Anawin)",
+    "decided_utc": "2026-12-25T06:43:31+00:00",
+    "decision": "NO-GO",
     "record": "metadata/approval_log.json (written by python -m src.approve)"
   },
   "owner": {

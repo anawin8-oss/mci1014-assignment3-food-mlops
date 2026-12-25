@@ -1,0 +1,13 @@
+[
+  {
+    "model": "uffa-waste-risk==1.0.0",
+    "model_sha256": "0b2906c4941501095af426c943531b710aa0ce578ecaf3d201b534586086f63e",
+    "decision": "NO-GO",
+    "decided_by": "S3 App maintainer (Anawin)",
+    "co_signed_by": "S1 Household grocery planner",
+    "reason": "Fails AQ-3 (97% flagged) and catches 1 of 13 wasted items at a usable list size; rules-only list stays",
+    "gate_verdict": "BLOCKED",
+    "gate_checked_utc": "2026-12-11T08:44:01+00:00",
+    "decided_utc": "2026-12-25T06:43:31+00:00"
+  }
+]
